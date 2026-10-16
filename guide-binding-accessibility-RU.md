@@ -1,6 +1,6 @@
 # Ручная привязка XMLTV и доступность управления
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility) · [Архитектура EPG](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/guide-architecture.md)
+[English](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility) · [Архитектура EPG](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/docs/guide-architecture.md)
 
 ## Исправление программы канала без редактирования плейлиста
 
@@ -41,4 +41,4 @@ npm run typecheck
 
 ---
 
-Source revision: [96469e6e](https://github.com/open-ott-play/ottplay-foss/tree/96469e6e31fbed109630d0994f1b20581a06a9c4). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [eeb41ffd](https://github.com/open-ott-play/ottplay-foss/tree/eeb41ffd817d3c842df3460feb0e57cb92cde9bc). This documentation may describe changes awaiting release; use the matching build.
