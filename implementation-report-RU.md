@@ -73,20 +73,27 @@ Plex «сбор → получение потока → отмена → пов�
 один пропущен** — native HLS проверяется в WebKit, а этот прогон выполнен в
 Chromium. Удалённый CI и согласованное слияние остаются отдельными этапами.
 
+Оставшаяся цепочка `test:port` и `test:unified` завершена поэтапно после
+исправления изолированных тестовых окружений. Упавшие проверки повторно
+прошли, оставшиеся команды завершились успешно. Это не утверждение об одном
+непрерывном запуске `npm test`. Точный шаг CI для Android bridge из девяти
+команд также прошёл локально.
+
 В Android `be0d800` локально прошли **101 тест приложения и 62 теста общего
 ядра**, debug/release lint, сборка Debug/Release/Full APK, release bundle и APK
 для instrumented-тестов. Сборка тестового APK не означает выполнение тестов
 на устройстве. На три подтверждённых замечания в
 [Android PR 68](https://github.com/open-ott-play/ottplay-android/pull/68) даны
-ответы, обсуждения закрыты; этап CI/релиза на диаграмме намеренно оставлен
-незавершённым.
+ответы, обсуждения закрыты. PR прошёл свои проверки и слит коммитом `5b644b94`;
+CI после слияния отслеживается отдельно. Общий этап CI/релиза плеера на
+диаграмме оставлен незавершённым.
 
 Полный web JavaScript вырос с **964 459 / 305 344** до **995 858 / 315 207**
 байт до/после gzip: **+31 399 / +9 863 байта**, около 3,26% / 3,23%.
 Кандидат с функциями занимал 995 587 / 315 103; последующие исправления добавили
 271 / 104 байта. Основной итоговый entry — 875 197 / 270 425. Источники:
-[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/roadmap-size-20261015.json),
-[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/roadmap-final-size-20261015.json) и
+[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-size-20261015.json),
+[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-final-size-20261015.json) и
 [методика](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU).
 
 Это стоимость в байтах, **не измеренное ускорение**. В суммы не входят
@@ -96,7 +103,7 @@ Chromium. Удалённый CI и согласованное слияние о�
 на устройствах. Этот отчёт не заявляет новую аппаратную проверку или выпуск
 бета-версии. Для продвижения остаются
 [список аппаратной приёмки](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU#проверка-на-устройствах-перед-выпуском)
-и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/RELEASING.md).
+и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/RELEASING.md).
 
 ## Доставка изменений
 
@@ -109,4 +116,4 @@ Chromium. Удалённый CI и согласованное слияние о�
 
 ---
 
-Source revision: [7477ddcc](https://github.com/open-ott-play/ottplay-foss/tree/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.

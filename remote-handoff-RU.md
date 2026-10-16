@@ -29,4 +29,4 @@ Stalker; фильмы, сериалы и непрерывная синхрони
 
 ---
 
-Source revision: [7477ddcc](https://github.com/open-ott-play/ottplay-foss/tree/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.

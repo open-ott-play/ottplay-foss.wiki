@@ -1,6 +1,6 @@
 # Измеренный объём JavaScript
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size) · [Возможности](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Исходные измерения](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/roadmap-size-20261015.json)
+[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size) · [Возможности](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Исходные измерения](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-size-20261015.json)
 
 ![Сравнение всего JavaScript одинаковыми инструментами](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-size.svg)
 
@@ -23,14 +23,14 @@ Node 26.8.2, TypeScript 5.9.3, Terser 5.51.2 и zlib 1.2.12. Использую�
 
 Позднее исправление абсолютного пути A/V добавляет один raw-байт. Ограничение
 повтора разбора HLS добавляет 37 raw / 36 gzip байт при сравнении одного снимка
-([измерение](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/parse-recovery-size-20261015.json)). Исправление владения переходом native Auto
+([измерение](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/parse-recovery-size-20261015.json)). Исправление владения переходом native Auto
 добавляет ещё 101 raw / 39 gzip байт
-([измерение](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/auto-recovery-size-20261015.json)). Полный объём raw после
+([измерение](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/auto-recovery-size-20261015.json)). Полный объём raw после
 этих исправлений, до правок доступности, — 995 726 байт; ID сборки и gzip могут измениться в конечном коммите. Точный результат доставляемой версии —
 `build/reports/classic-bundle.json` и `npm run check:size`.
 Чистая сборка `652726f8` с исправлениями фокуса диалогов и мыши занимает
 **995 858 raw / 315 207 gzip байт** для полного web-плеера
-([данные итоговых файлов](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/roadmap-final-size-20261015.json)). Главный
+([данные итоговых файлов](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-final-size-20261015.json)). Главный
 файл — 875 197 / 270 425, полный native — 995 816 / 315 259.
 Новые пределы сохраняют прежний запас для native/Node/суффикса версии:
 875 300 / 271 600 байт для главного файла; 996 100 / 316 400 для всех провайдеров.
@@ -44,4 +44,4 @@ Node 26.8.2, TypeScript 5.9.3, Terser 5.51.2 и zlib 1.2.12. Использую�
 
 ---
 
-Source revision: [7477ddcc](https://github.com/open-ott-play/ottplay-foss/tree/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.

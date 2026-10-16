@@ -1,6 +1,6 @@
 # Quality limits and live stream recovery
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU) · [Decoder ownership](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/device-media-backend.md)
+[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU) · [Decoder ownership](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/device-media-backend.md)
 
 The managed HTML5/HLS/Shaka player retains one playback lease while recovering
 from a failed source. It can also use up to three explicitly configured backup
@@ -122,8 +122,8 @@ budgets, HTTP authorization failures, pause/stop/source cancellation, Shaka
 teardown and VOD position retention. The five new playback labels are translated
 in all 88 shipped language packs; automated parity is not native-speaker review.
 Physical TV/D1 playback and provider-specific manifests still require device
-validation. [Editable diagram source](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/diagrams/stream-recovery.mmd).
+validation. [Editable diagram source](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/diagrams/stream-recovery.mmd).
 
 ---
 
-Source revision: [7477ddcc](https://github.com/open-ott-play/ottplay-foss/tree/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.

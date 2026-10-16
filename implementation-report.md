@@ -73,19 +73,26 @@ The complete browser run against this build finished with **194 passed and
 one skipped**: native HLS requires WebKit, while this run used Chromium.
 Hosted CI and the agreed merge sequence remain separate gates.
 
+The remaining `test:port` and `test:unified` chain was completed in resumed
+segments after correcting isolated test fixtures. Each failed target was rerun
+successfully, and the remaining commands finished successfully; this is not a
+claim of one uninterrupted `npm test` run. The exact nine-command Android bridge
+CI step also passed locally.
+
 For Android `be0d800`, **101 app tests and 62 shared-core tests** passed locally,
 as did debug/release lint, Debug/Release/Full APK assembly, the release bundle and
 androidTest APK compilation. Compilation of the instrumented-test APK is not
 execution on a device. The three confirmed review findings were answered and
-resolved in [Android PR 68](https://github.com/open-ott-play/ottplay-android/pull/68);
-the diagram deliberately leaves the CI/release gate pending.
+resolved in [Android PR 68](https://github.com/open-ott-play/ottplay-android/pull/68).
+That PR passed its checks and merged as `5b644b94`; post-merge CI is tracked
+separately. The diagram leaves the overall player CI/release gate pending.
 
 The complete web JavaScript total changed from **964,459 / 305,344** raw/gzip
 bytes to **995,858 / 315,207**: **+31,399 / +9,863 bytes** (about 3.26% / 3.23%).
 The feature candidate was 995,587 / 315,103; subsequent hardening added 271 / 104.
 The final main entry is 875,197 / 270,425. See the
-[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/roadmap-size-20261015.json),
-[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/evidence/roadmap-final-size-20261015.json) and
+[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-size-20261015.json),
+[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-final-size-20261015.json) and
 [measurement method](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size).
 
 These are byte costs, **not measured speed improvements**. Totals exclude media
@@ -94,7 +101,7 @@ engines, dictionaries, CSS, images and video. The explicit A/V sample adds
 screen-reader experience, real HDMI audio and provider behavior require their
 own measurements on target devices. No new physical-device result or beta
 release is asserted by this report. The [physical acceptance list](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery#physical-acceptance-before-promotion)
-and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/RELEASING.md) remain the promotion criteria.
+and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/RELEASING.md) remain the promotion criteria.
 
 ## Delivery
 
@@ -107,4 +114,4 @@ agreed current Plex fixes and their beta release as a separate delivery wave.
 
 ---
 
-Source revision: [7477ddcc](https://github.com/open-ott-play/ottplay-foss/tree/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.
