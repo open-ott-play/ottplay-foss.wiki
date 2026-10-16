@@ -1,6 +1,6 @@
 # Manual XMLTV binding and keyboard accessibility
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility-RU) · [Guide architecture](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/guide-architecture.md)
+[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility-RU) · [Guide architecture](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/guide-architecture.md)
 
 ## Fix a channel's guide without editing the playlist
 
@@ -43,4 +43,4 @@ Also run the ordinary build/ES5/bundle-size checks on the integrated branch. Bro
 
 ---
 
-Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.

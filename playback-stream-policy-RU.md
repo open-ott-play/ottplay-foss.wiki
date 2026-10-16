@@ -1,6 +1,6 @@
 # Ограничение качества и восстановление прямого эфира
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy) · [Владение декодером](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/device-media-backend.md)
+[English](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy) · [Владение декодером](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/device-media-backend.md)
 
 Управляемый HTML5/HLS/Shaka-плеер сохраняет один сеанс воспроизведения при
 восстановлении после ошибки. Для канала прямого эфира можно задать до трёх
@@ -102,8 +102,8 @@ HLS отфильтровывает варианты до загрузки вид
 Пять новых элементов интерфейса переведены во всех 88 языковых пакетах.
 Автопроверка структуры переводов не заменяет редактуру носителями языка.
 Физическое воспроизведение на TV/D1 и особенности конкретных провайдеров
-требуют аппаратной проверки. [Исходник диаграммы](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/diagrams/stream-recovery.mmd).
+требуют аппаратной проверки. [Исходник диаграммы](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/diagrams/stream-recovery.mmd).
 
 ---
 
-Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.

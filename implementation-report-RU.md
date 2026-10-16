@@ -92,8 +92,8 @@ CI после слияния отслеживается отдельно. Общ
 байт до/после gzip: **+31 399 / +9 863 байта**, около 3,26% / 3,23%.
 Кандидат с функциями занимал 995 587 / 315 103; последующие исправления добавили
 271 / 104 байта. Основной итоговый entry — 875 197 / 270 425. Источники:
-[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-size-20261015.json),
-[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-final-size-20261015.json) и
+[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-size-20261015.json),
+[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-final-size-20261015.json) и
 [методика](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU).
 
 Это стоимость в байтах, **не измеренное ускорение**. В суммы не входят
@@ -103,7 +103,36 @@ CI после слияния отслеживается отдельно. Общ
 на устройствах. Этот отчёт не заявляет новую аппаратную проверку или выпуск
 бета-версии. Для продвижения остаются
 [список аппаратной приёмки](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU#проверка-на-устройствах-перед-выпуском)
-и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/RELEASING.md).
+и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/RELEASING.md).
+
+## Интеграция после беты и повторное ревью
+
+После публикации beta.4 в ветку включён исходный код `39287792`.
+Версия runtime `9663b681` также исправляет возврат к прямому эфиру при
+ограничении качества HLS и позволяет восстановиться после повреждения журнала
+настроек до обычного запуска. Экран восстановления блокирует загрузку
+частичного аккаунта, предлагает повтор и подтверждаемый сброс, сохраняет
+посторонние cookies и предотвращает возврат старых настроек через cookies.
+Процесс и SVG-схема описаны в [руководстве](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery-RU).
+
+![Сравнение полного JavaScript после интеграции беты](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/post-beta-size.svg)
+
+При одинаковых Node 26.8.2, Rollup 4.64.5 и Terser 5.51.2 исходный код beta.4
+даёт **964 876 / 305 452** байта до/после gzip, интеграция —
+**1 000 388 / 316 600**: **+35 512 / +11 148 байт** (3,68% / 3,65%).
+Учтены все дополнительные провайдеры: семь в базе и восемь в интеграции.
+Основной файл новой сборки — 879 533 / 271 761 байт. Это отдельное сравнение;
+прежние графики выше сохраняют свои зафиксированные снимки.
+
+Обе локальные production-сборки пересоздают пять отслеживаемых файлов runtime
+и не заявляют встроенный идентификатор чистого исходного коммита. Это ограничение
+записано в отчётах: [база](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-baseline-size-20261015.json) и
+[интеграция](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-candidate-size-20261015.json). Эти локальные
+файлы не выдаются за опубликованные артефакты релиза. Сборка, ES5 и проверка
+нативных ресурсов проходят. Также прошли шесть целевых браузерных проверок:
+восстановление и сброс, клавиатура диалогов, указатель LG webOS и NetCast,
+два нажатия на ПК и ожидание Plex. Перед поставкой остаются интеграция PR 779
+и его усиленный CI.
 
 ## Доставка изменений
 
@@ -116,4 +145,4 @@ CI после слияния отслеживается отдельно. Общ
 
 ---
 
-Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.

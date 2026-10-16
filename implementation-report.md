@@ -91,8 +91,8 @@ The complete web JavaScript total changed from **964,459 / 305,344** raw/gzip
 bytes to **995,858 / 315,207**: **+31,399 / +9,863 bytes** (about 3.26% / 3.23%).
 The feature candidate was 995,587 / 315,103; subsequent hardening added 271 / 104.
 The final main entry is 875,197 / 270,425. See the
-[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-size-20261015.json),
-[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/docs/evidence/roadmap-final-size-20261015.json) and
+[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-size-20261015.json),
+[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-final-size-20261015.json) and
 [measurement method](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size).
 
 These are byte costs, **not measured speed improvements**. Totals exclude media
@@ -101,7 +101,36 @@ engines, dictionaries, CSS, images and video. The explicit A/V sample adds
 screen-reader experience, real HDMI audio and provider behavior require their
 own measurements on target devices. No new physical-device result or beta
 release is asserted by this report. The [physical acceptance list](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery#physical-acceptance-before-promotion)
-and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/a450541025bc55c816ea09480a1761016b9a174a/RELEASING.md) remain the promotion criteria.
+and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/RELEASING.md) remain the promotion criteria.
+
+## Post-beta integration and review
+
+After the publication of beta.4, source `39287792` was integrated into this
+branch. Runtime revision `9663b681` also fixes live-edge restoration under HLS
+quality limits and makes a damaged settings journal recoverable before normal
+startup. The recovery screen blocks partial account hydration, supports retry
+and a confirmed reset, preserves unrelated cookies, and prevents old cookie
+settings from returning after reset. See the
+[recovery process](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery) and its SVG diagram.
+
+![Post-beta complete JavaScript comparison](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/post-beta-size.svg)
+
+Reproducing both sources with Node 26.8.2, Rollup 4.64.5 and Terser 5.51.2 gives
+**964,876 / 305,452** raw/gzip bytes for the beta.4 source and
+**1,000,388 / 316,600** for the integration: **+35,512 / +11,148 bytes**
+(3.68% / 3.65%). These totals include all optional providers: seven in the
+baseline and eight in the integration. The new entry is 879,533 / 271,761.
+This is a separate comparison from the earlier frozen graphs above.
+
+Both local production builds regenerate five tracked runtime files and omit
+their clean-source revision claim. The reports record this limitation rather
+than identifying these local files as published release artifacts:
+[baseline](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-baseline-size-20261015.json) and
+[integration](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-candidate-size-20261015.json).
+The integration build and ES5/native checks pass. Six targeted browser checks
+also pass: journal recovery/reset, dialog keyboard behavior, LG webOS and
+NetCast pointer input, PC two-click selection, and the Plex owned wait. The
+next integration with PR 779 and its strengthened CI remain delivery gates.
 
 ## Delivery
 
@@ -114,4 +143,4 @@ agreed current Plex fixes and their beta release as a separate delivery wave.
 
 ---
 
-Source revision: [a4505410](https://github.com/open-ott-play/ottplay-foss/tree/a450541025bc55c816ea09480a1761016b9a174a). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.
