@@ -1,24 +1,30 @@
 # OTT-play documentation wiki
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/Home-RU) · [README](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/README.md) · [All interface languages](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/readme/README.md)
+[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/Home-RU) · [README](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/README.md) · [All interface languages](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/readme/README.md)
 
 This is the versioned documentation home in the source repository. GitHub can
 render these Markdown pages directly; maintaining them here keeps the instructions,
 diagrams and tests in the same review as the code. The separate [GitHub Wiki](https://github.com/open-ott-play/ottplay-foss/wiki)
 is exported from these sources and identifies its source revision on each page.
-See the [publishing instructions](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/wiki-publishing.md).
+See the [publishing instructions](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/wiki-publishing.md).
 
 ## Start and install
 
-- [English practical guide](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/README.md) and [Russian practical guide](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/README.ru.md).
-- [Localized quick starts for all 88 interface languages](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/readme/README.md).
+- [English practical guide](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/README.md) and [Russian practical guide](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/README.ru.md).
+- [Localized quick starts for all 88 interface languages](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/readme/README.md).
   These reuse translated UI captions and navigation steps. They are not 88
   translated engineering manuals; detailed guides are maintained in EN/RU.
-- [Android Full/API 22 packages and updates](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/android-distributions.md),
-  [Android build](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/android/README.md) and [Capacitor iOS/Android](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/capacitor-mobile.md).
-- [Desktop delivery on macOS](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/macos-local-delivery.md),
-  [Tauri signing/updater](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/tauri-updater-notarize.md) and
-  [local HTTP instances](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/local-http-deployment.md).
+- [Android Full/API 22 packages and updates](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/android-distributions.md),
+  [Android build](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/android/README.md) and [Capacitor iOS/Android](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/capacitor-mobile.md).
+- [Desktop delivery on macOS](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/macos-local-delivery.md),
+  [Tauri signing/updater](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/tauri-updater-notarize.md) and
+  [local HTTP instances](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/local-http-deployment.md).
+
+## Process and results
+
+- [Implementation report and colored diagrams](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report)
+  ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU)): reviewed changes, fixed regressions,
+  measured output and remaining release gates.
 
 ## Use the new capabilities
 
@@ -42,33 +48,33 @@ See the [publishing instructions](https://github.com/open-ott-play/ottplay-foss/
 
 ## Configure sources and inspect problems
 
-- [Plex sign-in and playback](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/plex-provider.md), [server-side media library](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/synology-library.md),
-  [guide architecture](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/guide-architecture.md) and [hosted EPG diagnostics](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/hosted-epg-diagnostics.md).
-- [Interface settings](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/interface-settings.md), [design history and credits](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/interface-history.md)
-  and [language catalogs/keyboards](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/localization.md).
-- [Remote workbench](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/remote-workbench.md), [runtime diagnostics](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/runtime-debug.md)
-  and [diagnostic consent, redaction and retention](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/diagnostic-security.md).
-- [Native device checklist](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/mode-b-device-smoke.md), [Tauri device checklist](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/mode-b-tauri-smoke.md)
-  and [browser window controls](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/browser-window-controls.md).
+- [Plex sign-in and playback](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/plex-provider.md), [server-side media library](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/synology-library.md),
+  [guide architecture](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/guide-architecture.md) and [hosted EPG diagnostics](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/hosted-epg-diagnostics.md).
+- [Interface settings](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/interface-settings.md), [design history and credits](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/interface-history.md)
+  and [language catalogs/keyboards](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/localization.md).
+- [Remote workbench](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/remote-workbench.md), [runtime diagnostics](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/runtime-debug.md)
+  and [diagnostic consent, redaction and retention](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/diagnostic-security.md).
+- [Native device checklist](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/mode-b-device-smoke.md), [Tauri device checklist](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/mode-b-tauri-smoke.md)
+  and [browser window controls](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/browser-window-controls.md).
 
 - [Measured feature cost](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size), raw evidence and SVG chart.
 
 ## Develop and release
 
-- [Architecture and ownership](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/architecture.md), [playback sessions](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/playback-session-architecture.md)
-  and [classic ES5 build](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/build-pipeline.md).
-- [Runtime asset names](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/asset-layout.md), [release policy](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/RELEASING.md),
-  [release operator runbook](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/release-workflow.md) and [RC fuzzing](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/FUZZING.md).
-- [Privacy policy](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/privacy-policy.md) and [MIT license](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/LICENSE).
+- [Architecture and ownership](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/architecture.md), [playback sessions](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/playback-session-architecture.md)
+  and [classic ES5 build](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/build-pipeline.md).
+- [Runtime asset names](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/asset-layout.md), [release policy](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/RELEASING.md),
+  [release operator runbook](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/release-workflow.md) and [RC fuzzing](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/FUZZING.md).
+- [Privacy policy](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/privacy-policy.md) and [MIT license](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/LICENSE).
 
 For documentation changes, run `npm run docs:generate` when a UI caption or
 quick-start template changes, then `npm run check:docs`. Keep EN/RU guides paired,
 keep capability restrictions next to claims, and distinguish local validation
 from physical device testing. Diagrams are reviewable repository assets; see
-[the guide binding SVG](https://github.com/open-ott-play/ottplay-foss/blob/f7af99d623184ae5073447e37de0a2fe9b962cf8/docs/images/guide-binding.svg) and the diagrams linked from
+[the guide binding SVG](https://github.com/open-ott-play/ottplay-foss/blob/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d/docs/images/guide-binding.svg) and the diagrams linked from
 the feature guides. The checker validates relative file destinations, not remote
 website uptime or every Markdown heading anchor.
 
 ---
 
-Source revision: [f7af99d6](https://github.com/open-ott-play/ottplay-foss/tree/f7af99d623184ae5073447e37de0a2fe9b962cf8). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [7477ddcc](https://github.com/open-ott-play/ottplay-foss/tree/7477ddcc5f20541b0a5bf54fb26cc6ebd7ab065d). This documentation may describe changes awaiting release; use the matching build.
