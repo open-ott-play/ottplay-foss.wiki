@@ -1,6 +1,6 @@
 # Measured JavaScript cost
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU) · [Feature guide](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery) · [Raw evidence](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-size-20261015.json)
+[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU) · [Feature guide](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery) · [Raw evidence](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/roadmap-size-20261015.json)
 
 ![Same-toolchain comparison of all player JavaScript](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-size.svg)
 
@@ -23,13 +23,13 @@ source identity. Gzip level 9 is applied separately to each emitted asset.
 
 A later rooted A/V asset URL adds one raw byte. The bounded HLS parse-retry
 fix adds 37 raw / 36 gzip bytes in an isolated same-snapshot comparison
-([evidence](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/parse-recovery-size-20261015.json)). The native Auto handoff ownership fix adds another 101 raw / 39 gzip bytes
-([evidence](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/auto-recovery-size-20261015.json)). The resulting full raw
+([evidence](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/parse-recovery-size-20261015.json)). The native Auto handoff ownership fix adds another 101 raw / 39 gzip bytes
+([evidence](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/auto-recovery-size-20261015.json)). The resulting full raw
 total before the accessibility regression fixes is 995,726 bytes; build identity and gzip bytes can change in the final commit. Final `build/reports/classic-bundle.json` and
 `npm run check:size` remain the authority for the exact delivered revision.
 The subsequent clean build `652726f8`, including pointer/dialog focus fixes,
 measures **995,858 raw / 315,207 gzip bytes** for the complete web player
-([final artifact evidence](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-final-size-20261015.json)). Its entry
+([final artifact evidence](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/roadmap-final-size-20261015.json)). Its entry
 is 875,197 / 270,425; native totals are 995,816 / 315,259.
 The caps for that snapshot retained the previous native/Node/release-suffix allowance:
 875,300 raw / 271,600 gzip for the entry; 996,100 / 316,400 for entry + providers.
@@ -53,8 +53,8 @@ including lazy Xtream. Current entry caps are 879,900 / 273,000; total caps are
 Both local production builds regenerate five tracked runtime files and omit
 the clean-source revision claim. These are reproduced local artifacts, not
 the published beta binaries. Tool versions, hashes and that limitation are
-recorded in the [baseline evidence](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-baseline-size-20261015.json)
-and [integration evidence](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-candidate-size-20261015.json).
+recorded in the [baseline evidence](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post-beta-baseline-size-20261015.json)
+and [integration evidence](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post-beta-candidate-size-20261015.json).
 The [implementation report](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report#post-beta-integration-and-review)
 explains the fixes and validation.
 
@@ -67,4 +67,4 @@ from this byte comparison. Those require separate measurements on target devices
 
 ---
 
-Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [96469e6e](https://github.com/open-ott-play/ottplay-foss/tree/96469e6e31fbed109630d0994f1b20581a06a9c4). This documentation may describe changes awaiting release; use the matching build.

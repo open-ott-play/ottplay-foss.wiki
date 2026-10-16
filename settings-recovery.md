@@ -71,4 +71,4 @@ allowlist.
 
 ---
 
-Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [96469e6e](https://github.com/open-ott-play/ottplay-foss/tree/96469e6e31fbed109630d0994f1b20581a06a9c4). This documentation may describe changes awaiting release; use the matching build.

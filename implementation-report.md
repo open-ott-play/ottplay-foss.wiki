@@ -91,8 +91,8 @@ The complete web JavaScript total changed from **964,459 / 305,344** raw/gzip
 bytes to **995,858 / 315,207**: **+31,399 / +9,863 bytes** (about 3.26% / 3.23%).
 The feature candidate was 995,587 / 315,103; subsequent hardening added 271 / 104.
 The final main entry is 875,197 / 270,425. See the
-[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-size-20261015.json),
-[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-final-size-20261015.json) and
+[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/roadmap-size-20261015.json),
+[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/roadmap-final-size-20261015.json) and
 [measurement method](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size).
 
 These are byte costs, **not measured speed improvements**. Totals exclude media
@@ -101,7 +101,7 @@ engines, dictionaries, CSS, images and video. The explicit A/V sample adds
 screen-reader experience, real HDMI audio and provider behavior require their
 own measurements on target devices. No new physical-device result or beta
 release is asserted by this report. The [physical acceptance list](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery#physical-acceptance-before-promotion)
-and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/RELEASING.md) remain the promotion criteria.
+and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/RELEASING.md) remain the promotion criteria.
 
 ## Post-beta integration and review
 
@@ -125,12 +125,37 @@ This is a separate comparison from the earlier frozen graphs above.
 Both local production builds regenerate five tracked runtime files and omit
 their clean-source revision claim. The reports record this limitation rather
 than identifying these local files as published release artifacts:
-[baseline](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-baseline-size-20261015.json) and
-[integration](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-candidate-size-20261015.json).
+[baseline](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post-beta-baseline-size-20261015.json) and
+[integration](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post-beta-candidate-size-20261015.json).
 The integration build and ES5/native checks pass. Six targeted browser checks
 also pass: journal recovery/reset, dialog keyboard behavior, LG webOS and
-NetCast pointer input, PC two-click selection, and the Plex owned wait. The
-next integration with PR 779 and its strengthened CI remain delivery gates.
+NetCast pointer input, PC two-click selection, and the Plex owned wait.
+
+## Browser-gate integration
+
+Source `c52f4d07` incorporates PR 779 from main `1ecbc0e7`. Both branches'
+test commands, recovery checks and Plex dialog assertions are preserved.
+TypeScript, lint, documentation, packaging/linker contracts, the production
+build and full compiled-bundle checks pass. All 27 emitted player/provider
+JavaScript files remain byte-identical to the measured artifacts above.
+The full device-browser suite on that build finishes with **196 passed and
+one expected Chromium skip** for the native-HLS case requiring WebKit.
+
+The exact packaged Mode A archive was unpacked only after checking its source,
+checksum and bundle/provider inventory. Chromium 156.0.8078.4, Firefox 157.0
+and WebKit 27.2 each passed all five profile scenarios without skips or retries:
+**15 local passes** with Playwright 1.64.0. The actual host was macOS 26.7.1,
+not the `macos-15` runner named in the selected profiles. Receipts explicitly
+record that distinction and are **not hosted-matrix or release qualification**.
+See the [local summary](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post779-local-acceptance/summary.json) and
+[reproduction recipe](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post779-local-acceptance/reproduce.sh), which
+expects an existing production build and refuses to replace an extracted
+candidate directory.
+
+The [browser policy](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/browser-compatibility.md) requires five hosted targets
+and 25 scenario executions for PR/beta checks; the complete RC has 35 targets
+and 166 executions. Fresh CI for this integration and completion of the
+already-running beta publication remain gates before this PR can merge.
 
 ## Delivery
 
@@ -143,4 +168,4 @@ agreed current Plex fixes and their beta release as a separate delivery wave.
 
 ---
 
-Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [96469e6e](https://github.com/open-ott-play/ottplay-foss/tree/96469e6e31fbed109630d0994f1b20581a06a9c4). This documentation may describe changes awaiting release; use the matching build.

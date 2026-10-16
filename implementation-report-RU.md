@@ -92,8 +92,8 @@ CI после слияния отслеживается отдельно. Общ
 байт до/после gzip: **+31 399 / +9 863 байта**, около 3,26% / 3,23%.
 Кандидат с функциями занимал 995 587 / 315 103; последующие исправления добавили
 271 / 104 байта. Основной итоговый entry — 875 197 / 270 425. Источники:
-[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-size-20261015.json),
-[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/roadmap-final-size-20261015.json) и
+[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/roadmap-size-20261015.json),
+[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/roadmap-final-size-20261015.json) и
 [методика](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU).
 
 Это стоимость в байтах, **не измеренное ускорение**. В суммы не входят
@@ -103,7 +103,7 @@ CI после слияния отслеживается отдельно. Общ
 на устройствах. Этот отчёт не заявляет новую аппаратную проверку или выпуск
 бета-версии. Для продвижения остаются
 [список аппаратной приёмки](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU#проверка-на-устройствах-перед-выпуском)
-и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/RELEASING.md).
+и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/RELEASING.md).
 
 ## Интеграция после беты и повторное ревью
 
@@ -126,13 +126,38 @@ CI после слияния отслеживается отдельно. Общ
 
 Обе локальные production-сборки пересоздают пять отслеживаемых файлов runtime
 и не заявляют встроенный идентификатор чистого исходного коммита. Это ограничение
-записано в отчётах: [база](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-baseline-size-20261015.json) и
-[интеграция](https://github.com/open-ott-play/ottplay-foss/blob/4e73990a8bec0048b6108aabfa901e687f1961ae/docs/evidence/post-beta-candidate-size-20261015.json). Эти локальные
+записано в отчётах: [база](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post-beta-baseline-size-20261015.json) и
+[интеграция](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post-beta-candidate-size-20261015.json). Эти локальные
 файлы не выдаются за опубликованные артефакты релиза. Сборка, ES5 и проверка
 нативных ресурсов проходят. Также прошли шесть целевых браузерных проверок:
 восстановление и сброс, клавиатура диалогов, указатель LG webOS и NetCast,
-два нажатия на ПК и ожидание Plex. Перед поставкой остаются интеграция PR 779
-и его усиленный CI.
+два нажатия на ПК и ожидание Plex.
+
+## Интеграция браузерной приёмки
+
+Версия `c52f4d07` включает PR 779 из main `1ecbc0e7`. Сохранены команды
+тестов обеих веток, проверки восстановления и диалогов Plex. Прошли TypeScript,
+lint, проверка документации, контрактов упаковки и сборщика, production-сборка
+и полный набор проверок скомпилированного кода. Все 27 JavaScript-файлов плеера
+и провайдеров побайтово совпадают с измеренными выше файлами.
+Полный браузерный набор на этой сборке завершился с **196 успешными проверками
+и одним ожидаемым пропуском в Chromium**: native HLS требует WebKit.
+
+Точный архив Mode A распакован после проверки исходного коммита, контрольной
+суммы и состава файлов плеера и провайдеров. Chromium 156.0.8078.4, Firefox
+157.0 и WebKit 27.2 прошли по пять сценариев без пропусков и повторных попыток:
+**15 локальных проверок** с Playwright 1.64.0. Фактическая ОС — macOS 26.7.1,
+а не `macos-15` из названия выбранных профилей. Это различие явно записано
+в отчётах; результаты **не подтверждают матрицу CI или квалификацию релиза**.
+Сохранены [сводный отчёт](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post779-local-acceptance/summary.json) и
+[команда воспроизведения](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/evidence/post779-local-acceptance/reproduce.sh).
+Она ожидает готовую production-сборку и отказывается заменять уже распакованный
+каталог кандидата.
+
+[Правила браузерной приёмки](https://github.com/open-ott-play/ottplay-foss/blob/96469e6e31fbed109630d0994f1b20581a06a9c4/docs/browser-compatibility.md) требуют пяти целей CI
+и 25 выполнений сценариев для PR/беты; полный RC — 35 целей и 166 выполнений.
+Перед слиянием этого PR остаются свежий CI интеграции и завершение уже
+запущенной публикации беты.
 
 ## Доставка изменений
 
@@ -145,4 +170,4 @@ CI после слияния отслеживается отдельно. Общ
 
 ---
 
-Source revision: [4e73990a](https://github.com/open-ott-play/ottplay-foss/tree/4e73990a8bec0048b6108aabfa901e687f1961ae). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [96469e6e](https://github.com/open-ott-play/ottplay-foss/tree/96469e6e31fbed109630d0994f1b20581a06a9c4). This documentation may describe changes awaiting release; use the matching build.
