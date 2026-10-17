@@ -91,17 +91,18 @@ The complete web JavaScript total changed from **964,459 / 305,344** raw/gzip
 bytes to **995,858 / 315,207**: **+31,399 / +9,863 bytes** (about 3.26% / 3.23%).
 The feature candidate was 995,587 / 315,103; subsequent hardening added 271 / 104.
 The final main entry is 875,197 / 270,425. See the
-[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/docs/evidence/roadmap-size-20261015.json),
-[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/docs/evidence/roadmap-final-size-20261015.json) and
+[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/evidence/roadmap-size-20261015.json),
+[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/evidence/roadmap-final-size-20261015.json) and
 [measurement method](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size).
 
 These are byte costs, **not measured speed improvements**. Totals exclude media
-engines, dictionaries, CSS, images and video. The explicit A/V sample adds
-464,652 packaged bytes separately. Startup time, frame pacing, memory use,
+engines, dictionaries, CSS, images and video. The measured snapshot included
+464,652 packaged A/V bytes; the [subsequent hosting change](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check)
+removes the clip from packages and requires internet for the explicit check. Startup time, frame pacing, memory use,
 screen-reader experience, real HDMI audio and provider behavior require their
 own measurements on target devices. No new physical-device result or beta
 release is asserted by this report. The [physical acceptance list](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery#physical-acceptance-before-promotion)
-and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/RELEASING.md) remain the promotion criteria.
+and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/RELEASING.md) remain the promotion criteria.
 
 ## Post-beta integration and review
 
@@ -125,8 +126,8 @@ This is a separate comparison from the earlier frozen graphs above.
 Both local production builds regenerate five tracked runtime files and omit
 their clean-source revision claim. The reports record this limitation rather
 than identifying these local files as published release artifacts:
-[baseline](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/docs/evidence/post-beta-baseline-size-20261015.json) and
-[integration](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/docs/evidence/post-beta-candidate-size-20261015.json).
+[baseline](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/evidence/post-beta-baseline-size-20261015.json) and
+[integration](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/evidence/post-beta-candidate-size-20261015.json).
 The integration build and ES5/native checks pass. Six targeted browser checks
 also pass: journal recovery/reset, dialog keyboard behavior, LG webOS and
 NetCast pointer input, PC two-click selection, and the Plex owned wait.
@@ -149,8 +150,8 @@ and WebKit 27.2 each passed all five profile scenarios without skips or retries:
 **15 local passes** with Playwright 1.64.0. The actual host was macOS 26.7.1,
 not the `macos-15` runner named in the selected profiles. Receipts explicitly
 record that distinction and are **not hosted-matrix or release qualification**.
-See the [local summary](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/docs/evidence/post779-local-acceptance/summary.json) and
-[reproduction recipe](https://github.com/open-ott-play/ottplay-foss/blob/eeb41ffd817d3c842df3460feb0e57cb92cde9bc/docs/evidence/post779-local-acceptance/reproduce.sh), which
+See the [local summary](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/evidence/post779-local-acceptance/summary.json) and
+[reproduction recipe](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/evidence/post779-local-acceptance/reproduce.sh), which
 expects an existing production build and refuses to replace an extracted
 candidate directory.
 
@@ -177,4 +178,4 @@ agreed current Plex fixes and their beta release as a separate delivery wave.
 
 ---
 
-Source revision: [eeb41ffd](https://github.com/open-ott-play/ottplay-foss/tree/eeb41ffd817d3c842df3460feb0e57cb92cde9bc). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [3ac53a9e](https://github.com/open-ott-play/ottplay-foss/tree/3ac53a9e877d02c663d910c9e4fa3e6e3e075298). This documentation may describe changes awaiting release; use the matching build.
