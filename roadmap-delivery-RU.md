@@ -1,6 +1,6 @@
 # Улучшения надёжности и медиатеки
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery) · [Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Архитектура](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/architecture.md)
+[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery) · [Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Архитектура](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/architecture.md)
 
 Здесь описан код этой ветки. Установленный старый релиз не получает эти функции
 автоматически. Плеер, сервер управления с CLI и отдельное Android-приложение —
@@ -16,7 +16,7 @@
 1. **Проверка изображения и звука.** [Информация → Аудио](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU)
    загружает с here.now восьмисекундный ролик (нужен интернет) с раздельными тонами и вспышками.
    Используется основной HTML5-декодер, только при простое или прямом эфире.
-   История просмотра не меняется. [Описание ролика](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/diagnostics/README.md).
+   История просмотра не меняется. [Описание ролика](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/diagnostics/README.md).
 2. **Возобновляемая настройка Local/Home.** CLI умеет планировать, применять,
    продолжать и проверять профиль. Перед повтором записи проверяет сохранённые
    значения. [Инструкция сервера управления](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.ru.md).
@@ -51,7 +51,7 @@
 переведены во всех; остальные новые меню используют уже переведённые строки.
 Проверяются ключи, параметры подстановки и согласованные исключения.
 Полные инженерные инструкции новых функций доступны на английском и русском.
-[Локализованные входные страницы](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/readme/README.md) — краткие инструкции запуска;
+[Локализованные входные страницы](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/readme/README.md) — краткие инструкции запуска;
 они не означают перевод всей исторической документации на 88 языков.
 
 Классическая сборка сохраняет синтаксис ES5. Возможности кодеков, Web API,
@@ -99,8 +99,8 @@ python3 scripts/check-av-diagnostic.py diagnostics/av-v1.mp4
 
 Отправленная команда, сохранённые настройки, декодированный ролик и пройденные
 unit-тесты — разные подтверждения. Их нельзя подменять друг другом при
-[выпуске релиза](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/RELEASING.md).
+[выпуске релиза](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/RELEASING.md).
 
 ---
 
-Source revision: [3ac53a9e](https://github.com/open-ott-play/ottplay-foss/tree/3ac53a9e877d02c663d910c9e4fa3e6e3e075298). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [b2458d18](https://github.com/open-ott-play/ottplay-foss/tree/b2458d189c817cd25a09a6e68e3e800e23772699). This documentation may describe changes awaiting release; use the matching build.

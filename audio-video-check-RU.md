@@ -34,7 +34,7 @@
 генератор и проверка аудио остаются в репозитории. Нужны интернет и HTTPS-доступ
 к here.now. Ошибка загрузки не доказывает неисправность декодера или динамиков.
 При сетевой ошибке тест закрывается с обычным восстановлением; зависший запрос
-ограничен теми же 15 секундами. [Данные хостинга](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/privacy-policy.md#optional-hosted-audio-video-check).
+ограничен теми же 15 секундами. [Данные хостинга](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/privacy-policy.md#optional-hosted-audio-video-check).
 
 Тесты владения декодером находятся в `tests/test_media_backend.cjs` и
 `tests/test_port_engine_lifecycle.cjs`. Они проверяют окончание, ошибки, отмену,
@@ -44,4 +44,4 @@ Stop, смену канала/источника, исключение при з
 
 ---
 
-Source revision: [3ac53a9e](https://github.com/open-ott-play/ottplay-foss/tree/3ac53a9e877d02c663d910c9e4fa3e6e3e075298). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [b2458d18](https://github.com/open-ott-play/ottplay-foss/tree/b2458d189c817cd25a09a6e68e3e800e23772699). This documentation may describe changes awaiting release; use the matching build.

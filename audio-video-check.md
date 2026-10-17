@@ -33,7 +33,7 @@ is excluded from web, Tauri, Capacitor and container packages. An internet
 connection and HTTPS access to here.now are required. A failed download does
 not diagnose the decoder or speakers. Network errors close the check through
 the same restoration path; a stalled request remains bounded by 15 seconds.
-See the [hosting privacy details](https://github.com/open-ott-play/ottplay-foss/blob/3ac53a9e877d02c663d910c9e4fa3e6e3e075298/docs/privacy-policy.md#optional-hosted-audio-video-check).
+See the [hosting privacy details](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/privacy-policy.md#optional-hosted-audio-video-check).
 Runtime ownership is covered by `tests/test_media_backend.cjs` and
 `tests/test_port_engine_lifecycle.cjs`: normal completion, error, explicit test
 cancellation, Stop, replacement, source changes, startup exceptions, VOD/archive
@@ -42,4 +42,4 @@ not substitute for watching and listening on physical hardware.
 
 ---
 
-Source revision: [3ac53a9e](https://github.com/open-ott-play/ottplay-foss/tree/3ac53a9e877d02c663d910c9e4fa3e6e3e075298). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [b2458d18](https://github.com/open-ott-play/ottplay-foss/tree/b2458d189c817cd25a09a6e68e3e800e23772699). This documentation may describe changes awaiting release; use the matching build.
