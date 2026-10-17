@@ -1,6 +1,6 @@
 # Manual audio/video check
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU) · [Stream recovery](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy) · [Fixture specification](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/diagnostics/README.md)
+[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU) · [Stream recovery](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy) · [Fixture specification](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/diagnostics/README.md)
 
 Use **player menu → Information → Audio → Play** to check the picture and sound
 with a known eight-second clip. This is the audible A/V check; the onboarding
@@ -52,7 +52,7 @@ The player uses this absolute HTTPS address:
 It requests the clip only when you choose **Play**, never as a startup preload.
 The file is **464,652 bytes**, with H.264 baseline video at 640×360 / 25 fps and
 AAC stereo audio. It is excluded from the Web, OTTPlay Server, Tauri, Capacitor
-and container packages. The [source file](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/diagnostics/av-v1.mp4), generator
+and container packages. The [source file](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/diagnostics/av-v1.mp4), generator
 and verifier remain in the repository; they are not an offline fallback in the
 installed player.
 
@@ -61,7 +61,7 @@ There is no bundled fallback or alternate diagnostic URL. Opening the link
 above in a browser can help check file availability, but does not exercise the
 player's decoder ownership or return-to-channel behavior. The hosting service
 receives normal connection information; see the
-[privacy details](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/privacy-policy.md#optional-hosted-audio-video-check).
+[privacy details](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/privacy-policy.md#optional-hosted-audio-video-check).
 
 ## How playback returns
 
@@ -107,11 +107,11 @@ capacity or synchronization latency. Quality ceilings and live backup-stream
 settings do not alter this diagnostic clip.
 
 The ownership and cleanup behavior is covered by
-[`tests/test_media_backend.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/tests/test_media_backend.cjs) and
-[`tests/test_port_engine_lifecycle.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/tests/test_port_engine_lifecycle.cjs).
+[`tests/test_media_backend.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/tests/test_media_backend.cjs) and
+[`tests/test_port_engine_lifecycle.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/tests/test_port_engine_lifecycle.cjs).
 Automated decoding and lifecycle checks do not substitute for watching and
 listening on the actual device; this guide claims no new physical-device result.
 
 ---
 
-Source revision: [eacb6a64](https://github.com/open-ott-play/ottplay-foss/tree/eacb6a64a81e0eb7c37e79d18d1771690982d7b4). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [80d886e0](https://github.com/open-ott-play/ottplay-foss/tree/80d886e017806a13209d40fb67753d3b9f8b7596). This documentation may describe changes awaiting release; use the matching build.

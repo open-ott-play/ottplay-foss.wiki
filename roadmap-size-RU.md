@@ -1,6 +1,6 @@
 # Измеренный объём JavaScript
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size) · [Возможности](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Исходные измерения](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/roadmap-size-20261015.json)
+[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size) · [Возможности](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Исходные измерения](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/roadmap-size-20261015.json)
 
 ![Сравнение всего JavaScript одинаковыми инструментами](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-size.svg)
 
@@ -29,14 +29,14 @@ Node 26.8.2, TypeScript 5.9.3, Terser 5.51.2 и zlib 1.2.12. Использую�
 добавила один raw-байт JavaScript в этой исторической последовательности.
 Это не измерение более позднего URL хостинга. Ограничение
 повтора разбора HLS добавляет 37 raw / 36 gzip байт при сравнении одного снимка
-([измерение](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/parse-recovery-size-20261015.json)). Исправление владения переходом native Auto
+([измерение](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/parse-recovery-size-20261015.json)). Исправление владения переходом native Auto
 добавляет ещё 101 raw / 39 gzip байт
-([измерение](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/auto-recovery-size-20261015.json)). Полный объём raw после
+([измерение](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/auto-recovery-size-20261015.json)). Полный объём raw после
 этих исправлений, до правок доступности, — 995 726 байт; ID сборки и gzip могут измениться в конечном коммите. Точный результат доставляемой версии —
 `build/reports/classic-bundle.json` и `npm run check:size`.
 Чистая сборка `652726f8` с исправлениями фокуса диалогов и мыши занимает
 **995 858 raw / 315 207 gzip байт** для полного web-плеера
-([данные итоговых файлов](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/roadmap-final-size-20261015.json)). Главный
+([данные итоговых файлов](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/roadmap-final-size-20261015.json)). Главный
 файл — 875 197 / 270 425, полный native — 995 816 / 315 259.
 Пределы этого снимка сохраняли прежний запас для native/Node/суффикса версии:
 875 300 / 271 600 байт для главного файла; 996 100 / 316 400 для всех провайдеров.
@@ -60,8 +60,8 @@ Xtream. Пределы главного файла в этом снимке — 
 Обе локальные production-сборки пересоздают пять отслеживаемых файлов runtime
 и не заявляют встроенный идентификатор чистого исходного коммита. Это локально
 воспроизведённые файлы, не опубликованные бинарные файлы беты. Версии инструментов,
-хеши и ограничение записаны в [данных базы](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post-beta-baseline-size-20261015.json)
-и [данных интеграции](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post-beta-candidate-size-20261015.json).
+хеши и ограничение записаны в [данных базы](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/post-beta-baseline-size-20261015.json)
+и [данных интеграции](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/post-beta-candidate-size-20261015.json).
 [Отчёт о реализации](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU#интеграция-после-беты-и-повторное-ревью)
 объясняет исправления и проверки.
 
@@ -88,4 +88,4 @@ JavaScript или размер нынешнего установщика тре�
 
 ---
 
-Source revision: [eacb6a64](https://github.com/open-ott-play/ottplay-foss/tree/eacb6a64a81e0eb7c37e79d18d1771690982d7b4). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [80d886e0](https://github.com/open-ott-play/ottplay-foss/tree/80d886e017806a13209d40fb67753d3b9f8b7596). This documentation may describe changes awaiting release; use the matching build.

@@ -1,6 +1,6 @@
 # Reliability and media improvements
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Architecture](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/architecture.md)
+[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Architecture](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/architecture.md)
 
 This guide describes the implementation at the source revision of this page, not
 the capabilities of an older installed release. Player, control service/CLI and native Android app
@@ -18,7 +18,7 @@ speed and device playback are separate acceptance checks.
    tones and matching flashes. It is fetched only after **Play**, never at startup;
    the media file is not included in player packages.
    It borrows the main HTML5 decoder only while idle or watching live TV. It does
-   not write viewing history. [Fixture specification](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/diagnostics/README.md).
+   not write viewing history. [Fixture specification](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/diagnostics/README.md).
 2. **Resumable Local/Home setup.** The control CLI can plan, apply, resume and
    verify a preset. It compares saved settings before retrying an uncertain write.
    [Control workflow](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.md).
@@ -53,7 +53,7 @@ The player ships 88 translation catalogs. The seven new quality/media labels
 are translated in every catalog; other new menus reuse existing translated
 labels. Catalog checks cover key parity, placeholders and reviewed exceptions.
 English and Russian engineering guides explain the same implementation limits.
-[Localized entry points](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/readme/README.md) are quick-start guides, not claims
+[Localized entry points](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/readme/README.md) are quick-start guides, not claims
 that every historical engineering document has 88 full translations.
 
 Classic output remains ES5 syntax. This does not mean every device supports
@@ -102,8 +102,8 @@ is authoritative for the corresponding commit, not for a later changed tree.
 
 Successful dispatch, saved settings, decoded samples and passing unit tests are
 different evidence. Release promotion must retain that distinction; see the
-[release strategy](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/RELEASING.md).
+[release strategy](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/RELEASING.md).
 
 ---
 
-Source revision: [eacb6a64](https://github.com/open-ott-play/ottplay-foss/tree/eacb6a64a81e0eb7c37e79d18d1771690982d7b4). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [80d886e0](https://github.com/open-ott-play/ottplay-foss/tree/80d886e017806a13209d40fb67753d3b9f8b7596). This documentation may describe changes awaiting release; use the matching build.

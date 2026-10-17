@@ -1,6 +1,6 @@
 # Ручная проверка изображения и звука
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check) · [Восстановление потока](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU) · [Описание тестового файла](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/diagnostics/README.md)
+[English](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check) · [Восстановление потока](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU) · [Описание тестового файла](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/diagnostics/README.md)
 
 Откройте **меню плеера → Информация → Звук → Воспроизвести**, чтобы проверить
 изображение и звук на известном восьмисекундном ролике. Это A/V-проверка со
@@ -56,7 +56,7 @@ A/V-проверке.
 Запрос отправляется только после выбора **Воспроизвести**. Предзагрузки при
 старте плеера нет. Размер файла — **464 652 байта**; видео — H.264 baseline,
 640×360 / 25 кадров/с, звук — AAC stereo. Ролик исключён из пакетов Web,
-OTTPlay Server, Tauri, Capacitor и контейнеров. [Исходный файл](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/diagnostics/av-v1.mp4),
+OTTPlay Server, Tauri, Capacitor и контейнеров. [Исходный файл](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/diagnostics/av-v1.mp4),
 генератор и проверяющий скрипт остаются в репозитории; установленный плеер не
 использует их как локальную офлайн-копию.
 
@@ -64,7 +64,7 @@ OTTPlay Server, Tauri, Capacitor и контейнеров. [Исходный ф
 ролика и альтернативного адреса диагностики нет. Прямая ссылка выше позволяет
 проверить доступность файла в браузере, но не проверяет управление декодером
 и возврат к каналу внутри плеера. Хостинг получает обычные сведения о соединении;
-подробнее — в [описании приватности](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/privacy-policy.md#optional-hosted-audio-video-check).
+подробнее — в [описании приватности](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/privacy-policy.md#optional-hosted-audio-video-check).
 
 ## Как плеер возвращается к просмотру
 
@@ -112,11 +112,11 @@ OTTPlay Server, Tauri, Capacitor и контейнеров. [Исходный ф
 потоки прямого эфира не изменяют этот диагностический ролик.
 
 Владение декодером и завершение проверки покрыты тестами
-[`tests/test_media_backend.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/tests/test_media_backend.cjs) и
-[`tests/test_port_engine_lifecycle.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/tests/test_port_engine_lifecycle.cjs).
+[`tests/test_media_backend.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/tests/test_media_backend.cjs) и
+[`tests/test_port_engine_lifecycle.cjs`](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/tests/test_port_engine_lifecycle.cjs).
 Автоматические проверки декодирования и жизненного цикла не заменяют наблюдение
 за реальным устройством; эта инструкция не заявляет новых физических испытаний.
 
 ---
 
-Source revision: [eacb6a64](https://github.com/open-ott-play/ottplay-foss/tree/eacb6a64a81e0eb7c37e79d18d1771690982d7b4). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [80d886e0](https://github.com/open-ott-play/ottplay-foss/tree/80d886e017806a13209d40fb67753d3b9f8b7596). This documentation may describe changes awaiting release; use the matching build.
