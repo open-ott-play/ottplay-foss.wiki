@@ -1,9 +1,9 @@
 # Reliability and media improvements
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Architecture](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/architecture.md)
+[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Architecture](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/architecture.md)
 
-This guide describes the implementation in this branch, not the capabilities of
-an older installed release. Player, control service/CLI and native Android app
+This guide describes the implementation at the source revision of this page, not
+the capabilities of an older installed release. Player, control service/CLI and native Android app
 are separate artifacts. Updating one does not update the others.
 
 ![Responsibilities and trust boundaries](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-components.svg)
@@ -14,9 +14,11 @@ speed and device playback are separate acceptance checks.
 ## What is implemented
 
 1. **A known audio/video sample.** [Information → Audio](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check)
-   streams an eight-second clip from here.now (internet required) with left/right tones and matching flashes.
+   streams an eight-second clip from here.now (internet required) with left/right
+   tones and matching flashes. It is fetched only after **Play**, never at startup;
+   the media file is not included in player packages.
    It borrows the main HTML5 decoder only while idle or watching live TV. It does
-   not write viewing history. [Fixture specification](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/diagnostics/README.md).
+   not write viewing history. [Fixture specification](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/diagnostics/README.md).
 2. **Resumable Local/Home setup.** The control CLI can plan, apply, resume and
    verify a preset. It compares saved settings before retrying an uncertain write.
    [Control workflow](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.md).
@@ -51,12 +53,13 @@ The player ships 88 translation catalogs. The seven new quality/media labels
 are translated in every catalog; other new menus reuse existing translated
 labels. Catalog checks cover key parity, placeholders and reviewed exceptions.
 English and Russian engineering guides explain the same implementation limits.
-[Localized entry points](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/readme/README.md) are quick-start guides, not claims
+[Localized entry points](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/readme/README.md) are quick-start guides, not claims
 that every historical engineering document has 88 full translations.
 
 Classic output remains ES5 syntax. This does not mean every device supports
 every codec, Web API, storage guarantee or native integration. The A/V preview
-is restricted to the managed HTML5 path; explicit guide bindings use the hosted
+is restricted to the main managed HTML5 path; device engine overrides such as
+PC2/Video.js and native engines are excluded. Explicit guide bindings use the hosted
 or native XMLTV implementation; optional external companion protocols may not
 support them. Device-specific acceptance still requires the actual device.
 
@@ -99,8 +102,8 @@ is authoritative for the corresponding commit, not for a later changed tree.
 
 Successful dispatch, saved settings, decoded samples and passing unit tests are
 different evidence. Release promotion must retain that distinction; see the
-[release strategy](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/RELEASING.md).
+[release strategy](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/RELEASING.md).
 
 ---
 
-Source revision: [b2458d18](https://github.com/open-ott-play/ottplay-foss/tree/b2458d189c817cd25a09a6e68e3e800e23772699). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [eacb6a64](https://github.com/open-ott-play/ottplay-foss/tree/eacb6a64a81e0eb7c37e79d18d1771690982d7b4). This documentation may describe changes awaiting release; use the matching build.

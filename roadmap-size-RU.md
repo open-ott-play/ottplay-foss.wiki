@@ -1,10 +1,14 @@
 # Измеренный объём JavaScript
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size) · [Возможности](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Исходные измерения](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/roadmap-size-20261015.json)
+[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size) · [Возможности](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Исходные измерения](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/roadmap-size-20261015.json)
 
 ![Сравнение всего JavaScript одинаковыми инструментами](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-size.svg)
 
-Главный файл вместе со всеми дополнительными модулями провайдеров вырос на
+Здесь сохранены измерения JavaScript для указанных ниже снимков исходного кода.
+Это не измерения текущей версии, установочных пакетов или сетевого трафика.
+
+В начальном сравнении главный файл со всеми дополнительными модулями
+провайдеров вырос на
 **31 128 байт / 9 759 байт gzip**, то есть примерно **3,23% / 3,20%**. Это цена
 новых функций; сокращение объёма или ускорение исполнения здесь не заявляется.
 Xtream загружается лениво, но учитывается в полном объёме JavaScript.
@@ -21,16 +25,18 @@ Node 26.8.2, TypeScript 5.9.3, Terser 5.51.2 и zlib 1.2.12. Использую�
 - Модуль M3U вырос на 184 / 82 байта; новый Xtream занимает 4 110 / 1 748.
   Остальные шесть дополнительных модулей побайтово не изменились.
 
-Позднее исправление абсолютного пути A/V добавляет один raw-байт. Ограничение
+До переноса ролика на here.now замена его URL на локальный путь от корня сайта
+добавила один raw-байт JavaScript в этой исторической последовательности.
+Это не измерение более позднего URL хостинга. Ограничение
 повтора разбора HLS добавляет 37 raw / 36 gzip байт при сравнении одного снимка
-([измерение](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/parse-recovery-size-20261015.json)). Исправление владения переходом native Auto
+([измерение](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/parse-recovery-size-20261015.json)). Исправление владения переходом native Auto
 добавляет ещё 101 raw / 39 gzip байт
-([измерение](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/auto-recovery-size-20261015.json)). Полный объём raw после
+([измерение](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/auto-recovery-size-20261015.json)). Полный объём raw после
 этих исправлений, до правок доступности, — 995 726 байт; ID сборки и gzip могут измениться в конечном коммите. Точный результат доставляемой версии —
 `build/reports/classic-bundle.json` и `npm run check:size`.
 Чистая сборка `652726f8` с исправлениями фокуса диалогов и мыши занимает
 **995 858 raw / 315 207 gzip байт** для полного web-плеера
-([данные итоговых файлов](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/roadmap-final-size-20261015.json)). Главный
+([данные итоговых файлов](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/roadmap-final-size-20261015.json)). Главный
 файл — 875 197 / 270 425, полный native — 995 816 / 315 259.
 Пределы этого снимка сохраняли прежний запас для native/Node/суффикса версии:
 875 300 / 271 600 байт для главного файла; 996 100 / 316 400 для всех провайдеров.
@@ -49,26 +55,37 @@ Node 26.8.2, TypeScript 5.9.3, Terser 5.51.2 и zlib 1.2.12. Использую�
 - Рост полного web-пакета: **35 512 / 11 148 байт (3,68% / 3,65%)**.
 
 В базе учтены семь семейств провайдеров, в интеграции — восемь, включая ленивый
-Xtream. Текущие пределы главного файла — 879 900 / 273 000, полного набора —
+Xtream. Пределы главного файла в этом снимке — 879 900 / 273 000, полного набора —
 1 000 800 / 317 800 байт; сохранён запас для native, Node и идентификатора релиза.
 Обе локальные production-сборки пересоздают пять отслеживаемых файлов runtime
 и не заявляют встроенный идентификатор чистого исходного коммита. Это локально
 воспроизведённые файлы, не опубликованные бинарные файлы беты. Версии инструментов,
-хеши и ограничение записаны в [данных базы](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/post-beta-baseline-size-20261015.json)
-и [данных интеграции](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/post-beta-candidate-size-20261015.json).
+хеши и ограничение записаны в [данных базы](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post-beta-baseline-size-20261015.json)
+и [данных интеграции](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post-beta-candidate-size-20261015.json).
 [Отчёт о реализации](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU#интеграция-после-беты-и-повторное-ревью)
 объясняет исправления и проверки.
 
-**Границы измерения:** внешние медиадвижки, языковые словари, CSS, изображения
-и видео сюда не входят. В измеренном снимке A/V-ролик добавлял **464 652 байта в пакет**.
-Теперь он [загружается с here.now](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU) только при явной
-диагностике и исключён из всех пакетов плеера. Удалено 464 652 байта исходного
-медиаресурса; экономия сжатого пакета зависит от формата архива.
-Исторические измерения JavaScript выше не изменены.
+**Границы измерения:** в суммы JavaScript не входят внешние медиадвижки,
+языковые словари, CSS, изображения и видео. Исторические пакеты плеера также
+содержали **A/V-ролик размером 464 652 байта**, не учтённый в суммах выше.
+Его нынешняя доставка отделена от этих измерений:
+
+- **Репозиторий:** `diagnostics/av-v1.mp4` остаётся вместе с генератором и
+  проверкой для воспроизводимости. Наличие исходного файла не включает его в пакет.
+- **Пакеты:** Web/OTTPlay Server, Tauri, Capacitor и Docker не содержат ролик.
+  Исключено 464 652 байта исходного медиаресурса; это не измеренное уменьшение
+  сжатого установщика на 464 652 байта. Его размер зависит от формата архива
+  и других изменений сборки.
+- **Сеть:** плеер запрашивает ролик с here.now только при явном запуске
+  [A/V-проверки](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU). Нужен интернет; для стартового
+  воспроизведения ролик не загружается.
+
+Исторические измерения JavaScript выше не изменены. Влияние URL хостинга на
+JavaScript или размер нынешнего установщика требуют отдельного сравнения.
 88 README — документация репозитория, не исполняемые ресурсы плеера.
 Из этих чисел нельзя вывести скорость запуска, FPS, расход памяти или
 производительность больших каталогов: это отдельные измерения на устройствах.
 
 ---
 
-Source revision: [b2458d18](https://github.com/open-ott-play/ottplay-foss/tree/b2458d189c817cd25a09a6e68e3e800e23772699). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [eacb6a64](https://github.com/open-ott-play/ottplay-foss/tree/eacb6a64a81e0eb7c37e79d18d1771690982d7b4). This documentation may describe changes awaiting release; use the matching build.

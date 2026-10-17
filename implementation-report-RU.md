@@ -6,7 +6,9 @@
 Измеренный снимок плеера — `652726f8`, отдельно собранного native Android —
 `be0d800`. CI, слияние и выпуск остаются самостоятельными этапами. Последующий
 коммит документации или тестов не доказывает, что установленное устройство
-получило обновление.
+получило обновление. Состояния этапов ниже относятся к историческим снимкам,
+а не к текущему статусу выпуска. Опубликованные сборки доступны в
+[GitHub Releases](https://github.com/open-ott-play/ottplay-foss/releases).
 
 ![Процесс реализации и этапы приёмки](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/implementation-process.svg)
 
@@ -91,20 +93,26 @@ CI после слияния отслеживается отдельно. Общ
 Полный web JavaScript вырос с **964 459 / 305 344** до **995 858 / 315 207**
 байт до/после gzip: **+31 399 / +9 863 байта**, около 3,26% / 3,23%.
 Кандидат с функциями занимал 995 587 / 315 103; последующие исправления добавили
-271 / 104 байта. Основной итоговый entry — 875 197 / 270 425. Источники:
-[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/roadmap-size-20261015.json),
-[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/roadmap-final-size-20261015.json) и
+271 / 104 байта. Основной итоговый entry этого снимка — 875 197 / 270 425. Источники:
+[сравнение с базой](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/roadmap-size-20261015.json),
+[измерение итогового артефакта](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/roadmap-final-size-20261015.json) и
 [методика](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU).
 
-Это стоимость в байтах, **не измеренное ускорение**. В суммы не входят
-медиадвижки, словари, CSS, изображения и видео. В измеренном снимке A/V-образец добавлял
-464 652 байта к ресурсам; [последующий вынос на here.now](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU)
-исключает его из пакетов и требует интернет для явной проверки. Время запуска, плавность кадров, память,
+Это исторические измерения JavaScript в байтах, **не измеренное ускорение**.
+В суммы не входят медиадвижки, словари, CSS, изображения и видео. Пакеты плеера
+для этого снимка отдельно содержали A/V-ролик размером 464 652 байта.
+После [переноса на хостинг](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU) `diagnostics/av-v1.mp4`
+остаётся в репозитории с генератором и проверкой для воспроизводимости, но не
+включается в пакеты Web/OTTPlay Server, Tauri, Capacitor и Docker. Плеер запрашивает
+его с here.now только при явной A/V-проверке, которой нужен интернет; при стартовом
+воспроизведении он не загружается. Исключение 464 652 байт исходного медиаресурса
+не устанавливает экономию в сжатых установщиках и не меняет исторические
+измерения JavaScript. Время запуска, плавность кадров, память,
 экранный диктор, HDMI-звук и поведение провайдера требуют собственных измерений
 на устройствах. Этот отчёт не заявляет новую аппаратную проверку или выпуск
 бета-версии. Для продвижения остаются
 [список аппаратной приёмки](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU#проверка-на-устройствах-перед-выпуском)
-и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/RELEASING.md).
+и [правила релиза](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/RELEASING.md).
 
 ## Интеграция после беты и повторное ревью
 
@@ -127,8 +135,8 @@ CI после слияния отслеживается отдельно. Общ
 
 Обе локальные production-сборки пересоздают пять отслеживаемых файлов runtime
 и не заявляют встроенный идентификатор чистого исходного коммита. Это ограничение
-записано в отчётах: [база](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/post-beta-baseline-size-20261015.json) и
-[интеграция](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/post-beta-candidate-size-20261015.json). Эти локальные
+записано в отчётах: [база](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post-beta-baseline-size-20261015.json) и
+[интеграция](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post-beta-candidate-size-20261015.json). Эти локальные
 файлы не выдаются за опубликованные артефакты релиза. Сборка, ES5 и проверка
 нативных ресурсов проходят. Также прошли шесть целевых браузерных проверок:
 восстановление и сброс, клавиатура диалогов, указатель LG webOS и NetCast,
@@ -152,8 +160,8 @@ lint, проверка документации, контрактов упако
 **15 локальных проверок** с Playwright 1.64.0. Фактическая ОС — macOS 26.7.1,
 а не `macos-15` из названия выбранных профилей. Это различие явно записано
 в отчётах; результаты **не подтверждают матрицу CI или квалификацию релиза**.
-Сохранены [сводный отчёт](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/post779-local-acceptance/summary.json) и
-[команда воспроизведения](https://github.com/open-ott-play/ottplay-foss/blob/b2458d189c817cd25a09a6e68e3e800e23772699/docs/evidence/post779-local-acceptance/reproduce.sh).
+Сохранены [сводный отчёт](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post779-local-acceptance/summary.json) и
+[команда воспроизведения](https://github.com/open-ott-play/ottplay-foss/blob/eacb6a64a81e0eb7c37e79d18d1771690982d7b4/docs/evidence/post779-local-acceptance/reproduce.sh).
 Она ожидает готовую production-сборку и отказывается заменять уже распакованный
 каталог кандидата.
 
@@ -180,4 +188,4 @@ lint, проверка документации, контрактов упако
 
 ---
 
-Source revision: [b2458d18](https://github.com/open-ott-play/ottplay-foss/tree/b2458d189c817cd25a09a6e68e3e800e23772699). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [eacb6a64](https://github.com/open-ott-play/ottplay-foss/tree/eacb6a64a81e0eb7c37e79d18d1771690982d7b4). This documentation may describe changes awaiting release; use the matching build.
