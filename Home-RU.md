@@ -1,88 +1,73 @@
-# Вики документации OTT-play
+<a id="ott-play-documentation-wiki"></a>
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Русское руководство](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/README.ru.md) · [Все языки интерфейса](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/readme/README.md)
+# Wiki документации OTT-play
 
-Это версионируемый индекс документации в репозитории исходного кода. GitHub
-показывает эти Markdown-файлы напрямую; инструкции, схемы и код проходят один
-review. Отдельная [GitHub Wiki](https://github.com/open-ott-play/ottplay-foss/wiki)
-публикуется из этих исходников; внизу каждой страницы указана ревизия.
-[Как обновить публикацию](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/wiki-publishing.md).
+<!-- language-navigation:start -->
+<p dir="ltr">
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home" lang="en" dir="ltr">English</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-ar" lang="ar" dir="rtl">العربية</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-bn" lang="bn" dir="ltr">বাংলা</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-cs" lang="cs" dir="ltr">Čeština</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-de" lang="de" dir="ltr">Deutsch</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-es" lang="es" dir="ltr">Español</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-fa" lang="fa" dir="rtl">فارسی</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-fr" lang="fr" dir="ltr">Français</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-he" lang="he" dir="rtl">עברית</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-hi" lang="hi" dir="ltr">हिन्दी</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-id" lang="id" dir="ltr">Bahasa Indonesia</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-it" lang="it" dir="ltr">Italiano</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-ja" lang="ja" dir="ltr">日本語</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-ko" lang="ko" dir="ltr">한국어</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-nl" lang="nl" dir="ltr">Nederlands</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-pl" lang="pl" dir="ltr">Polski</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-pt" lang="pt" dir="ltr">Português</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-RU" lang="ru" dir="ltr">Русский</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-th" lang="th" dir="ltr">ไทย</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-tr" lang="tr" dir="ltr">Türkçe</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-uk" lang="uk" dir="ltr">Українська</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-vi" lang="vi" dir="ltr">Tiếng Việt</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/Home-zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a>
+</p>
+<!-- language-navigation:end -->
 
-## Начало работы и установка
+[README](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/README.ru.md) · [Все языки интерфейса](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/readme/README.md)
 
-- [Полное практическое руководство RU](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/README.ru.md) и [EN](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/README.md).
-- [Краткие инструкции для всех 88 языков](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/readme/README.md): переведённые
-  подписи интерфейса и шаги навигации. Это не 88 переводов инженерных руководств;
-  подробные инструкции поддерживаются на английском и русском.
-- [Android Full/API 22 и обновления](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/android-distributions.md),
-  [сборка Android](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/android/README.md), [Capacitor iOS/Android](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/capacitor-mobile.md).
-- [Локальная доставка macOS](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/macos-local-delivery.md),
-  [подпись и обновление Tauri](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/tauri-updater-notarize.md),
-  [локальные HTTP-инстансы](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/local-http-deployment.md).
+Это главная страница версионируемой документации в репозитории исходников. GitHub отображает эти Markdown-страницы напрямую; их хранение здесь позволяет проверять инструкции, схемы и тесты вместе с кодом. Отдельная [GitHub Wiki](https://github.com/open-ott-play/ottplay-foss/wiki) экспортируется из этих исходников и указывает исходную ревизию на каждой странице. См. [инструкцию публикации](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/wiki-publishing.md).
 
-## Процесс и результат
+<a id="start-and-install"></a>
 
-- [Браузерная приёмка и проверка кандидата](https://github.com/open-ott-play/ottplay-foss/wiki/browser-compatibility-RU)
-  ([English](https://github.com/open-ott-play/ottplay-foss/wiki/browser-compatibility)): цели проверок, цветные схемы,
-  проверка точного пакета и отдельные локальные результаты.
+## Запуск и установка
 
-- [Отчёт с цветными диаграммами](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU)
-  ([English](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report)): ход работы, исправленные ошибки,
-  измерения и оставшиеся условия выпуска.
+- [Практическое руководство](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/README.ru.md), доступное на [24 языках документации](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/manual-translations.md).
+- [Локализованные краткие инструкции для всех 88 языков интерфейса](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/readme/README.md). Они используют переведённые подписи интерфейса и шаги навигации. Это не 88 переведённых инженерных руководств. Основное руководство и парные руководства по возможностям полностью доступны на 24 языках.
+- [Пакеты и обновления Android Full/API 22](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/android-distributions.md), [сборка Android](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/android/README.md) и [Capacitor iOS/Android](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/capacitor-mobile.md).
+- [Настольная поставка для macOS](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/macos-local-delivery.md), [подпись и обновление Tauri](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/tauri-updater-notarize.md) и [локальные HTTP-экземпляры](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/local-http-deployment.md).
+
+<a id="process-and-results"></a>
+
+## Процесс и результаты
+
+- [Квалификация браузеров и проверка кандидата](https://github.com/open-ott-play/ottplay-foss/wiki/browser-compatibility-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/browser-compatibility-RU)): настроенные цели, цветные схемы, проверки точных пакетов и отдельные локальные результаты.
+
+- [Отчёт о реализации и цветные схемы](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU)): проверенные изменения, исправленные регрессии, измеренные результаты и оставшиеся условия выпуска.
+
+<a id="use-the-new-capabilities"></a>
 
 ## Новые возможности
 
-- [Реализованные функции и границы платформ](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU)
-  ([English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery)).
-- [Пределы качества, резервные потоки и восстановление эфира](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU)
-  ([English](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy)).
-- [Ручная XMLTV-привязка и доступность классического интерфейса](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility-RU)
-  ([English](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility)).
-- [Проверка изображения и звука с here.now](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU)
-  ([English](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check)): **Информация → Звук → Воспроизвести**,
-  ожидаемые тоны, схема хостинга и возврат к эфиру. Ролик загружается по запросу,
-  требует интернета и отсутствует в пакетах плеера. Отдельное онлайн-демо
-  с движущейся таблицей беззвучно.
-- [Каталог фильмов и сериалов Xtream](https://github.com/open-ott-play/ottplay-foss/wiki/xtream-media-RU) ([English](https://github.com/open-ott-play/ottplay-foss/wiki/xtream-media)).
-- [Handoff между плеерами одного источника](https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-RU) ([English](https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff)).
-- [Журнал настроек и восстановление](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery-RU) ([English](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery)).
-- [Надёжное управление, возобновление профилей и handoff](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.ru.md)
-  ([English](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.md)).
-  Нужны согласованная версия контроллера/CLI и настроенные разрешения.
-- [Сохранение языка и роли аудио/субтитров в нативном Android](https://github.com/open-ott-play/ottplay-android/blob/be0d8008c75b0badede7022dbb9096e11914227f/docs/TRACK-PREFERENCES.ru.md)
-  ([English](https://github.com/open-ott-play/ottplay-android/blob/be0d8008c75b0badede7022dbb9096e11914227f/docs/TRACK-PREFERENCES.md)).
-  Kotlin-приложение устанавливается отдельно от Capacitor APK этого репозитория.
+- [Поставка возможностей и границы платформ](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU)).
+- [Пределы качества, явные резервные источники эфира и ограниченное восстановление](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU)).
+- [Ручная привязка XMLTV и доступность классических элементов](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility-RU)).
+- [Размещённая в сети проверка изображения и звука](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU)): **Информация → Аудио → Воспроизвести**, ожидаемые сигналы, схема размещения и возврат к прямому эфиру. Ролик загружается по требованию, нуждается в интернете и отсутствует в пакетах плеера. Отдельная сетевая демонстрация движущегося шаблона работает без звука.
+- [Библиотека фильмов и сериалов Xtream](https://github.com/open-ott-play/ottplay-foss/wiki/xtream-media-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/xtream-media-RU)).
+- [Передача состояния плеера в пределах одного источника](https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-RU)).
+- [Локальный журнал настроек и восстановление](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery-RU) ([Русский](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery-RU)).
+- [Надёжное управление, возобновляемые профили и передача](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.md) ([Русский](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.ru.md)). Нужны соответствующая ревизия контроллера/CLI и настроенные права.
+- [Семантические предпочтения аудио и субтитров в нативном Android](https://github.com/open-ott-play/ottplay-android/blob/be0d8008c75b0badede7022dbb9096e11914227f/docs/TRACK-PREFERENCES.md) ([Русский](https://github.com/open-ott-play/ottplay-android/blob/be0d8008c75b0badede7022dbb9096e11914227f/docs/TRACK-PREFERENCES.ru.md)). Нативное Kotlin-приложение отделено от Capacitor APK этого репозитория.
 
-## Источники, настройка и диагностика
+<a id="configure-sources-and-inspect-problems"></a>
 
-- [Plex](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/plex-provider.md), [серверная медиатека](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/synology-library.md),
-  [архитектура программы передач](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/guide-architecture.md),
-  [диагностика hosted EPG](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/hosted-epg-diagnostics.md).
-- [Оформление интерфейса](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/interface-settings.md),
-  [история и авторы тем](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/interface-history.md), [локализация и клавиатуры](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/localization.md).
-- [Удалённая рабочая панель](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/remote-workbench.md),
-  [диагностика исполнения](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/runtime-debug.md), [разрешения и очистка логов](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/diagnostic-security.md).
-- [Проверки нативных устройств](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/mode-b-device-smoke.md),
-  [Tauri](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/mode-b-tauri-smoke.md), [оконные кнопки браузера](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/browser-window-controls.md).
+## Настройка источников и разбор проблем
 
-- [Измеренный объём новых функций](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU), исходные данные и SVG-график.
+- [Вход в Plex и воспроизведение](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/plex-provider.md), [серверная медиатека](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/synology-library.md), [архитектура телегида](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/guide-architecture.md) и [диагностика размещённого EPG](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/hosted-epg-diagnostics.md).
+- [Настройки интерфейса](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/interface-settings.md), [история дизайна и благодарности](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/interface-history.md) и [языковые каталоги и клавиатуры](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/localization.md).
+- [Удалённое рабочее окружение](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/remote-workbench.md), [диагностика выполнения](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/runtime-debug.md) и [согласие на диагностику, удаление чувствительных данных и хранение](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/diagnostic-security.md).
+- [Проверки нативных устройств](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/mode-b-device-smoke.md), [проверки устройств Tauri](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/mode-b-tauri-smoke.md) и [управление окном браузера](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/browser-window-controls.md).
 
-## Разработка и выпуски
+- [Измеренная стоимость возможностей](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU), исходные данные и график SVG.
 
-- [Архитектура и владение ресурсами](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/architecture.md),
-  [сеансы воспроизведения](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/playback-session-architecture.md),
-  [сборка ES5](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/build-pipeline.md), [имена ресурсов](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/asset-layout.md).
-- [Политика релизов](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/RELEASING.md), [инструкция оператора](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/release-workflow.md),
-  [фаззинг RC](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/FUZZING.md), [приватность](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/privacy-policy.md), [лицензия MIT](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/LICENSE).
+<a id="develop-and-release"></a>
 
-Если поменялись подписи интерфейса или общий шаблон краткого запуска, выполните
-`npm run docs:generate`, затем `npm run check:docs`. Обновляйте EN/RU-руководства
-парой. Ограничения платформ должны стоять рядом с описанием функции; локальные
-тесты не заменяют проверки реального устройства. Схемы хранятся в репозитории:
-[пример SVG привязки XMLTV](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/images/guide-binding.svg). Проверка ссылок
-подтверждает наличие локальных файлов, но не доступность внешних сайтов и не
-все якоря заголовков Markdown.
+## Разработка и выпуск
+
+- [Архитектура и владение](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/architecture.md), [сеансы воспроизведения](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/playback-session-architecture.md) и [классическая сборка ES5](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/build-pipeline.md).
+- [Имена runtime-ресурсов](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/asset-layout.md), [политика релизов](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/RELEASING.md), [инструкция оператора релиза](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/release-workflow.md) и [фаззинг RC](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/FUZZING.md).
+- [Политика конфиденциальности](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/privacy-policy.md) и [лицензия MIT](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/LICENSE).
+
+При изменении документации запускайте `npm run docs:generate`, если меняется подпись интерфейса или шаблон краткой инструкции, затем `npm run check:docs`. Поддерживайте полноту всех переводов, указывайте ограничения рядом с заявлениями о возможностях и отличайте локальную проверку от испытаний на физических устройствах. Схемы — проверяемые файлы репозитория; см. [SVG привязки телегида](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/images/guide-binding.svg) и схемы по ссылкам из руководств. Проверка валидирует относительные пути к файлам, а не доступность внешних сайтов или каждый якорь заголовка Markdown.
 
 ---
 
-Source revision: [80d886e0](https://github.com/open-ott-play/ottplay-foss/tree/80d886e017806a13209d40fb67753d3b9f8b7596). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [f51bac7a](https://github.com/open-ott-play/ottplay-foss/tree/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0). This documentation may describe changes awaiting release; use the matching build.

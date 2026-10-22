@@ -1,67 +1,50 @@
-# Улучшения надёжности и медиатеки
+# Улучшения надёжности и воспроизведения
 
-[English](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery) · [Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home) · [Архитектура](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/architecture.md)
+<!-- language-navigation:start -->
+<p dir="ltr">
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery" lang="en" dir="ltr">English</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-ar" lang="ar" dir="rtl">العربية</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-bn" lang="bn" dir="ltr">বাংলা</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-cs" lang="cs" dir="ltr">Čeština</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-de" lang="de" dir="ltr">Deutsch</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-es" lang="es" dir="ltr">Español</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-fa" lang="fa" dir="rtl">فارسی</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-fr" lang="fr" dir="ltr">Français</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-he" lang="he" dir="rtl">עברית</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-hi" lang="hi" dir="ltr">हिन्दी</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-id" lang="id" dir="ltr">Bahasa Indonesia</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-it" lang="it" dir="ltr">Italiano</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-ja" lang="ja" dir="ltr">日本語</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-ko" lang="ko" dir="ltr">한국어</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-nl" lang="nl" dir="ltr">Nederlands</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-pl" lang="pl" dir="ltr">Polski</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-pt" lang="pt" dir="ltr">Português</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU" lang="ru" dir="ltr">Русский</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-th" lang="th" dir="ltr">ไทย</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-tr" lang="tr" dir="ltr">Türkçe</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-uk" lang="uk" dir="ltr">Українська</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-vi" lang="vi" dir="ltr">Tiếng Việt</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a>
+</p>
+<!-- language-navigation:end -->
 
-Здесь описан код ревизии, из которой опубликована страница. Старый релиз не получает эти функции
-автоматически. Плеер, сервер управления с CLI и отдельное Android-приложение —
-разные сборки; обновление одной не обновляет остальные.
+[Wiki](https://github.com/open-ott-play/ottplay-foss/wiki/Home-RU) · [Архитектура](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/architecture.md)
 
-![Компоненты и границы доверия](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-components.svg)
+Эта инструкция описывает реализацию в ревизии исходников этой страницы, а не возможности старого установленного релиза. Плеер, сервер управления с CLI и отдельное Android-приложение — разные артефакты. Обновление одного не обновляет остальные.
 
-[Измеренный объём и график сравнения](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU) приведены отдельно;
-скорость выполнения и воспроизведение на устройствах — другие проверки.
+![Ответственность компонентов и границы доверия](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-components.svg)
 
-## Реализованные пункты
+См. [измеренный объём в байтах и график сравнения](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size-RU); скорость выполнения и воспроизведение на устройствах проверяются отдельно.
 
-1. **Проверка изображения и звука.** [Информация → Звук](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU)
-   загружает с here.now восьмисекундный ролик (нужен интернет) с раздельными
-   тонами и вспышками. Загрузка начинается только по команде **Воспроизвести**,
-   не при старте приложения; в пакетах плеера медиафайла нет.
-   Используется основной HTML5-декодер, только при простое или прямом эфире.
-   История просмотра не меняется. [Описание ролика](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/diagnostics/README.md).
-2. **Возобновляемая настройка Local/Home.** CLI умеет планировать, применять,
-   продолжать и проверять профиль. Перед повтором записи проверяет сохранённые
-   значения. [Инструкция сервера управления](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.ru.md).
-3. **Ограниченное восстановление воспроизведения.** Временные ошибки HLS/Shaka
-   используют конечный бюджет повторов. Ошибки авторизации и неподдерживаемый
-   DRM завершают попытку. Смена канала/источника и Stop отменяют старые операции.
-4. **Сохраняемые ограничения качества.** Максимальные высота и битрейт ограничивают
-   адаптивный выбор. Переход на другой декодер не должен обходить ограничение.
-5. **Предпочтения дорожек в native Android.** Отдельное приложение запоминает
-   язык, назначение и подпись дорожки, Auto и выключенные субтитры; индекс дорожки
-   другого потока не используется как предпочтение.
-6. **Ограниченные ключи управления.** Сервер выдаёт интеграции права только на
-   заданные устройства и действия, без административного ключа.
-7. **Явное сопоставление XMLTV.** Канал плейлиста привязывается к конкретному
-   источнику EPG и XMLTV ID. [EPG и доступность](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility-RU).
-8. **Фильмы и сериалы Xtream.** Загружается выбранный каталог, эпизоды — после
-   открытия сериала. [Контракт медиатеки](https://github.com/open-ott-play/ottplay-foss/wiki/xtream-media-RU).
-9. **Доступность классического интерфейса.** Списки сообщают выбранный элемент,
-   диалоги удерживают и возвращают клавиатурный фокус, уведомления имеют live region.
-10. **Сохраняемые исходы команд.** Ограниченный журнал сервера хранит сведения о
-    дубликатах и результате. После перезапуска команды вслепую не повторяются.
-11. **Передача просмотра устройству.** Передаются ссылки на эфир/архив того же
-    настроенного источника; получатель сам получает URL. [Контракт](https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-RU).
-12. **Явные резервные потоки.** Для прямого эфира можно задать альтернативы,
-    использующие тот же конечный бюджет. [Качество и повторы](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU).
-13. **Восстановление пакетных настроек.** Для поддерживаемых записей в native
-    localStorage работает журнал отката. [Гарантии хранения](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery-RU).
+<a id="what-is-implemented"></a>
+
+## Что реализовано
+
+1. **Известный аудиовидеоролик.** [Информация → Звук](https://github.com/open-ott-play/ottplay-foss/wiki/audio-video-check-RU) воспроизводит восьмисекундный ролик с here.now (нужен интернет) с левыми/правыми тонами и соответствующими вспышками. Он загружается только после **Воспроизвести**, никогда при старте; медиафайл не входит в пакеты плеера. Он временно занимает основной HTML5-декодер только при простое или просмотре прямого эфира. История просмотра не записывается. [Спецификация ролика](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/diagnostics/README.md).
+2. **Возобновляемая настройка Local/Home.** CLI управления умеет планировать, применять, продолжать и проверять профиль. Перед повтором записи с неопределённым исходом он сравнивает сохранённые настройки. [Процесс управления](https://github.com/open-ott-play/ottplay-control-server/blob/9b28c08eefca3948c78336e7e16a45e6fc492e31/docs/reliable-control.md).
+3. **Ограниченное восстановление воспроизведения.** Временные ошибки HLS/Shaka используют общую конечную политику восстановления. Ошибки аутентификации и неподдерживаемый DRM завершают запрос. Stop, смена канала и замена источника отменяют устаревшие операции.
+4. **Сохраняемые ограничения качества.** Максимальные высота и битрейт ограничивают адаптивный выбор; переход на нативный движок не должен незаметно обходить действующее ограничение.
+5. **Предпочтения дорожек нативного Android.** Отдельное Android-приложение запоминает намерение по языку/роли/подписи, включая Auto и выключенные субтитры, вместо переноса индекса дорожки из другого потока.
+6. **Операторы команд с ограниченными правами.** Контроллер может выдать учётным данным доступ к конкретным устройствам/действиям без передачи административных учётных данных.
+7. **Явные привязки XMLTV.** Канал в области плейлиста можно связать с конкретным источником и XMLTV ID. [Привязки программы и доступность](https://github.com/open-ott-play/ottplay-foss/wiki/guide-binding-accessibility-RU).
+8. **Фильмы и сериалы Xtream.** Медиатека лениво загружает выбранный каталог, затем эпизоды сериала. [Контракт медиатеки](https://github.com/open-ott-play/ottplay-foss/wiki/xtream-media-RU).
+9. **Доступные классические элементы управления.** Списки каналов сообщают семантику выбора; модальные диалоги удерживают и возвращают клавиатурный фокус; уведомления имеют live region.
+10. **Устойчивые результаты команд.** Необязательный ограниченный журнал контроллера сохраняет сведения о дедупликации и исходах. Перезапуск никогда не повторяет команды вслепую.
+11. **Явная передача просмотра устройству.** Ссылки на эфир/архив передаются плееру с тем же настроенным источником. Получатель сам разрешает свой URL. [Контракт](https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-RU).
+12. **Явные резервные потоки.** Каналы прямого эфира используют настроенные альтернативы в рамках той же конечной политики восстановления. [Ограничения, восстановление и резервы](https://github.com/open-ott-play/ottplay-foss/wiki/playback-stream-policy-RU).
+13. **Восстанавливаемые пакеты настроек.** Нативный localStorage использует журнал отката для поддерживаемых записей нескольких ключей. [Гарантии хранения](https://github.com/open-ott-play/ottplay-foss/wiki/settings-recovery-RU).
+
+<a id="language-and-compatibility-coverage"></a>
 
 ## Языки и совместимость
 
-В плеере 88 языковых каталогов. Семь новых подписей качества и медиатеки
-переведены во всех; остальные новые меню используют уже переведённые строки.
-Проверяются ключи, параметры подстановки и согласованные исключения.
-Полные инженерные инструкции новых функций доступны на английском и русском.
-[Локализованные входные страницы](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/readme/README.md) — краткие инструкции запуска;
-они не означают перевод всей исторической документации на 88 языков.
+Плеер поставляется с 88 каталогами переводов. Семь новых подписей качества/медиа переведены в каждом каталоге; другие новые меню используют уже переведённые строки. Проверки каталогов охватывают соответствие ключей, параметры подстановки и согласованные исключения. Парные инженерные инструкции объясняют те же ограничения реализации на [24 языках документации](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/manual-translations.md). [Локализованные входные страницы](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/readme/README.md) — инструкции быстрого старта, а не утверждение о 88 полных переводах каждого исторического инженерного документа.
 
-Классическая сборка сохраняет синтаксис ES5. Возможности кодеков, Web API,
-хранилищ и native-интеграций зависят от устройства. A/V-проверка ограничена
-основным управляемым HTML5-путём; подменяющие его движки устройств, в том числе
-PC2/Video.js и нативные, исключены. Явная привязка EPG работает через hosted/native XMLTV.
-Старые внешние companion-протоколы могут её не поддерживать. Проверка на самом
-устройстве остаётся отдельным этапом.
+Классическая сборка сохраняет синтаксис ES5. Это не означает, что каждое устройство поддерживает все кодеки, Web API, гарантии хранения или нативные интеграции. A/V-проверка ограничена основным управляемым HTML5-путём; подменяющие его движки устройств, например PC2/Video.js и нативные движки, исключены. Явная привязка программы использует hosted- или native-реализацию XMLTV; необязательные внешние companion-протоколы могут её не поддерживать. Приёмка для конкретного устройства по-прежнему требует самого устройства.
+
+<a id="reproduce-the-checks"></a>
 
 ## Повторение проверок
 
@@ -76,34 +59,23 @@ npm run check:size
 python3 scripts/check-av-diagnostic.py diagnostics/av-v1.mp4
 ```
 
-Последняя команда требует FFmpeg/FFprobe: декодируются оба аудиоканала,
-проверяются энергия, разделение и тишина. Наличие AAC-дорожки само по себе
-не доказывает наличие звука. JS-тесты проверяют отмену, ошибки записи,
-восстановление после перезапуска, смену источника и некорректные входные данные.
-Проверка объёма учитывает и дополнительные модули провайдеров.
+Медиаверификатору нужны FFmpeg/FFprobe. Он декодирует оба аудиоканала и проверяет их энергию, разделение и тишину; наличие AAC-дорожки само по себе не доказывает наличие слышимого содержимого. Обычные JavaScript-тесты проверяют отмену, неудачные записи, восстановление после перезапуска, смену источника и некорректные входные данные. Финальные проверки сборки включают необязательные семейства провайдеров, а не только основной входной файл.
 
-Для сервера управления: `go test -race ./...`, `go vet ./...`,
-`python3 -m unittest discover -s tests`. Для native Android — тесты предпочтений
-дорожек и резервных копий, затем debug APK. Результат CI относится к конкретному
-коммиту, а не к любым последующим изменениям.
+В контроллере выполните `go test -race ./...`, `go vet ./...` и `python3 -m unittest discover -s tests`. В нативном Android запустите модульные тесты предпочтений дорожек и резервирования настроек, соберите debug APK. CI каждого репозитория подтверждает соответствующий коммит, а не изменённое позднее дерево.
 
-## Проверка на устройствах перед выпуском
+<a id="physical-acceptance-before-promotion"></a>
 
-- На телевизоре проверить левый/правый звук, вспышки, Stop и возврат к эфиру.
-  Тесты декодера не доказывают звук HDMI или плавность изображения.
-- Проверить недоступный поток, отказ резервного URL, смену канала во время
-  повтора и фактическое ограничение качества выбранного декодера.
-- Проверить списки и диалоги клавиатурой, пультом и доступным экранным диктором.
-- Привязать похожие названия каналов к разным XMLTV ID и проверить программу.
-- Прервать применение тестового профиля, перезапустить сервер, продолжить и
-  проверить. Передать просмотр в совпадающий и несовпадающий источник.
-- В native Android сменить потоки с другим порядком дорожек, перезапустить
-  приложение и проверить Auto, выключенные субтитры и выбранный язык.
+## Физическая приёмка перед продвижением релиза
 
-Отправленная команда, сохранённые настройки, декодированный ролик и пройденные
-unit-тесты — разные подтверждения. Их нельзя подменять друг другом при
-[выпуске релиза](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/RELEASING.md).
+- На целевом телевизоре выполните A/V-проверку, подтвердите левый/правый звук, видимые вспышки, Stop и возврат к прямому эфиру. Тесты декодера не доказывают звук HDMI или плавность.
+- Проверьте разрешённые/запрещённые потоки, отказ резерва и смену канала во время ожидающего повтора. Подтвердите выбранное ограничение качества на фактическом движке.
+- Проверьте фокус списков/диалогов клавиатурой, пультом и доступным экранным диктором.
+- Привяжите два похожих названия каналов к разным XMLTV ID и проверьте программу.
+- Прервите применение тестового профиля, перезапустите контроллер, продолжите и проверьте. Передайте просмотр источнику как с совпадающей, так и с несовпадающей конфигурацией.
+- В нативном Android переключитесь между потоками с разным порядком дорожек, перезапустите приложение и подтвердите явные Auto/Off и предпочтительный язык.
+
+Успешная отправка команды, сохранённые настройки, декодированные образцы и пройденные модульные тесты — разные подтверждения. Продвижение релиза должно сохранять это различие; см. [стратегию выпуска](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/RELEASING.md).
 
 ---
 
-Source revision: [80d886e0](https://github.com/open-ott-play/ottplay-foss/tree/80d886e017806a13209d40fb67753d3b9f8b7596). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [f51bac7a](https://github.com/open-ott-play/ottplay-foss/tree/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0). This documentation may describe changes awaiting release; use the matching build.

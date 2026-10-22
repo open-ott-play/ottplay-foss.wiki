@@ -1,6 +1,16 @@
 # From feature list to verified behavior
 
-[Русский](https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU) · [Feature contracts](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery) · [Size evidence](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size)
+<!-- language-navigation:start -->
+<p dir="ltr">
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report" lang="en" dir="ltr">English</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-ar" lang="ar" dir="rtl">العربية</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-bn" lang="bn" dir="ltr">বাংলা</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-cs" lang="cs" dir="ltr">Čeština</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-de" lang="de" dir="ltr">Deutsch</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-es" lang="es" dir="ltr">Español</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-fa" lang="fa" dir="rtl">فارسی</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-fr" lang="fr" dir="ltr">Français</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-he" lang="he" dir="rtl">עברית</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-hi" lang="hi" dir="ltr">हिन्दी</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-id" lang="id" dir="ltr">Bahasa Indonesia</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-it" lang="it" dir="ltr">Italiano</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-ja" lang="ja" dir="ltr">日本語</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-ko" lang="ko" dir="ltr">한국어</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-nl" lang="nl" dir="ltr">Nederlands</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-pl" lang="pl" dir="ltr">Polski</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-pt" lang="pt" dir="ltr">Português</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-RU" lang="ru" dir="ltr">Русский</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-th" lang="th" dir="ltr">ไทย</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-tr" lang="tr" dir="ltr">Türkçe</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-uk" lang="uk" dir="ltr">Українська</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-vi" lang="vi" dir="ltr">Tiếng Việt</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/implementation-report-zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a>
+</p>
+<!-- language-navigation:end -->
+
+[Feature contracts](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery) · [Size evidence](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size)
 
 This report records the implementation and hardening process, not a release
 announcement. The measured player snapshot is `652726f8`; the separately built
@@ -20,7 +30,9 @@ player, control service/CLI and independent native Android application.
 Ownership was assigned by component so simultaneous changes could be reviewed
 and integrated without replacing another component's work. New UI reused
 existing translated labels or added catalog entries across all 88 languages;
-full engineering guides were written in English and Russian.
+full engineering guides were originally written in English and Russian. The
+main manual and paired feature guides now have complete editions in
+[24 documentation languages](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/manual-translations.md).
 
 Implementation was followed by independent cross-review and executable
 regressions. A reported problem was checked against the actual callback,
@@ -94,8 +106,8 @@ The complete web JavaScript total changed from **964,459 / 305,344** raw/gzip
 bytes to **995,858 / 315,207**: **+31,399 / +9,863 bytes** (about 3.26% / 3.23%).
 The feature candidate was 995,587 / 315,103; subsequent hardening added 271 / 104.
 The final main entry in that snapshot is 875,197 / 270,425. See the
-[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/roadmap-size-20261015.json),
-[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/roadmap-final-size-20261015.json) and
+[baseline measurement](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/evidence/roadmap-size-20261015.json),
+[final artifact measurement](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/evidence/roadmap-final-size-20261015.json) and
 [measurement method](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-size).
 
 These are historical JavaScript byte costs, **not measured speed improvements**.
@@ -111,7 +123,7 @@ JavaScript measurements. Startup time, frame pacing, memory use,
 screen-reader experience, real HDMI audio and provider behavior require their
 own measurements on target devices. No new physical-device result or beta
 release is asserted by this report. The [physical acceptance list](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery#physical-acceptance-before-promotion)
-and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/RELEASING.md) remain the promotion criteria.
+and [release strategy](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/RELEASING.md) remain the promotion criteria.
 
 ## Post-beta integration and review
 
@@ -135,8 +147,8 @@ This is a separate comparison from the earlier frozen graphs above.
 Both local production builds regenerate five tracked runtime files and omit
 their clean-source revision claim. The reports record this limitation rather
 than identifying these local files as published release artifacts:
-[baseline](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/post-beta-baseline-size-20261015.json) and
-[integration](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/post-beta-candidate-size-20261015.json).
+[baseline](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/evidence/post-beta-baseline-size-20261015.json) and
+[integration](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/evidence/post-beta-candidate-size-20261015.json).
 The integration build and ES5/native checks pass. Six targeted browser checks
 also pass: journal recovery/reset, dialog keyboard behavior, LG webOS and
 NetCast pointer input, PC two-click selection, and the Plex owned wait.
@@ -159,8 +171,8 @@ and WebKit 27.2 each passed all five profile scenarios without skips or retries:
 **15 local passes** with Playwright 1.64.0. The actual host was macOS 26.7.1,
 not the `macos-15` runner named in the selected profiles. Receipts explicitly
 record that distinction and are **not hosted-matrix or release qualification**.
-See the [local summary](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/post779-local-acceptance/summary.json) and
-[reproduction recipe](https://github.com/open-ott-play/ottplay-foss/blob/80d886e017806a13209d40fb67753d3b9f8b7596/docs/evidence/post779-local-acceptance/reproduce.sh), which
+See the [local summary](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/evidence/post779-local-acceptance/summary.json) and
+[reproduction recipe](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/evidence/post779-local-acceptance/reproduce.sh), which
 expects an existing production build and refuses to replace an extracted
 candidate directory.
 
@@ -187,4 +199,4 @@ agreed current Plex fixes and their beta release as a separate delivery wave.
 
 ---
 
-Source revision: [80d886e0](https://github.com/open-ott-play/ottplay-foss/tree/80d886e017806a13209d40fb67753d3b9f8b7596). This documentation may describe changes awaiting release; use the matching build.
+Source revision: [f51bac7a](https://github.com/open-ott-play/ottplay-foss/tree/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0). This documentation may describe changes awaiting release; use the matching build.

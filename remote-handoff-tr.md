@@ -1,0 +1,33 @@
+<a id="explicit-playback-handoff"></a>
+
+# Açık oynatma devri
+
+<!-- language-navigation:start -->
+<p dir="ltr">
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff" lang="en" dir="ltr">English</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-ar" lang="ar" dir="rtl">العربية</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-bn" lang="bn" dir="ltr">বাংলা</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-cs" lang="cs" dir="ltr">Čeština</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-de" lang="de" dir="ltr">Deutsch</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-es" lang="es" dir="ltr">Español</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-fa" lang="fa" dir="rtl">فارسی</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-fr" lang="fr" dir="ltr">Français</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-he" lang="he" dir="rtl">עברית</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-hi" lang="hi" dir="ltr">हिन्दी</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-id" lang="id" dir="ltr">Bahasa Indonesia</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-it" lang="it" dir="ltr">Italiano</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-ja" lang="ja" dir="ltr">日本語</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-ko" lang="ko" dir="ltr">한국어</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-nl" lang="nl" dir="ltr">Nederlands</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-pl" lang="pl" dir="ltr">Polski</a>
+<br>
+<a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-pt" lang="pt" dir="ltr">Português</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-RU" lang="ru" dir="ltr">Русский</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-th" lang="th" dir="ltr">ไทย</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-tr" lang="tr" dir="ltr">Türkçe</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-uk" lang="uk" dir="ltr">Українська</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-vi" lang="vi" dir="ltr">Tiếng Việt</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a> · <a href="https://github.com/open-ott-play/ottplay-foss/wiki/remote-handoff-zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a>
+</p>
+<!-- language-navigation:end -->
+
+[İyileştirmeler](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-tr)
+
+Güncel oynatıcı ve kontrol CLI'siyle `ott handoff SOURCE TARGET` komutunu çalıştırın. Kaynak oynatmayı sürdürür. Hedefte aynı kaynak/hesap yapılandırılmış olmalı ve benzersiz, sabit bir kanal kimliği bulunmalıdır. Kanal başvuruları sürümlü yerel parmak izleridir; sağlayıcının ham öğe kimlikleri değildir. Klasik M3U satırları, akış URL'sinin tam halini yalnızca yerel karma girdisi olarak kullanır. Bu nedenle bağımsız olarak imzalanan veya yeniden yazılan URL'ler güvenlik gereği eşleştirilmez. Yaklaşık ad eşleştirmesi yapılmaz; kimlik bilgileri veya oynatılabilir URL'ler aktarılmaz. Sürüm 1, M3U, Xtream ve Stalker için canlı/arşiv oynatmayı destekler; VOD/diziler ve izleme geçmişinin sürekli eşitlenmesi desteklenmez.
+
+`playback_handoff_export` boş parametreleri kabul eder ve `data.handoff` döndürür:
+
+```json
+{"version":1,"provider":"m3u","source_id":"opaque-source-id","item_id":"channel-v1:01234567.89abcdef","kind":"live"}
+```
+
+Arşiv başvuruları `kind: "archive"` ve tamsayı `archive_start` kullanır (Unix saniyesi olarak geçerli oynatma konumu). `playback_handoff_import` yalnızca `{"handoff": ...}` kabul eder. Hedef, komutu göndermeden önce katalog kimliğini, arşiv kullanılabilirliğini, ebeveyn/kiosk ilkelerini ve mevcut kontrol sahipliğini doğrular. Akışları kendi sağlayıcısı üzerinden çözümler. Kabul edilen içe aktarma `{"status":"ok","data":{"dispatched":true,"kind":"live"}}` döndürür. Gönderim, videonun çözüldüğünü veya HDMI sesinin duyulduğunu doğrulamaz.
+
+Ret yanıtları yalnızca bir hata kodu gösterir: `unsupported`, `invalid_request`, `no_current_item`, `source_mismatch`, `item_unavailable`, `ambiguous_item`, `policy_denied`, `busy`, `playback_failed`, `context_changed`. Başvurular sınırlandırılmıştır; alıcı ek alanları reddeder. Dışa/içe aktarma için kapsamı sınırlı operatör izinleri kullanın ve denetleyici bağlantısını koruyun. Kaynak kimliği, aktarılabilir erişim bilgisi değil, içeriği yorumlanmayan bir eşleştirme anahtarıdır.
+
+`node tests/test_remote_handoff.cjs` komutunu çalıştırın. Kimlik doğrulama, sonuçlar ve komut TTL davranışı için [kontrol kılavuzuna](https://github.com/open-ott-play/ottplay-control-server/blob/main/docs/reliable-control.md) bakın.
+
+---
+
+Source revision: [f51bac7a](https://github.com/open-ott-play/ottplay-foss/tree/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0). This documentation may describe changes awaiting release; use the matching build.
