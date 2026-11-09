@@ -1,0 +1,52 @@
+<svg
+    aria-labelledby="title desc"
+    role="img"
+    viewBox="0 0 1040 600"
+    xmlns="http://www.w3.org/2000/svg"
+>
+    <title id="title">Размер JavaScript плеера</title>
+    <desc id="desc">
+        Историческое сравнение исходников, а не текущих пакетов: весь JavaScript веб-плеера и провайдеров вырос с 964459 до 995587 байт без сжатия и с 305344 до 315103 байт gzip. Рост около 3,2 процента. Это подсчёт байтов, а не тест производительности. Видео A/V и внешние среды выполнения не включены. Исходное видео A/V остаётся в репозитории; текущие пакеты его не содержат, а проверка загружает его с here.now.
+    </desc>
+    <rect fill="#f5f8fc" height="600" rx="20" width="1040" />
+    <g fill="#163047" font-family="system-ui,sans-serif">
+        <text font-size="27" font-weight="700" x="40" y="48">
+            Плеер + все провайдеры
+        </text>
+        <text font-size="16" x="40" y="80">
+            История: bbf9ca7b → cae971da · Node 26.8.2 · gzip 9 ·
+            v1.1.55
+        </text>
+        <text font-size="21" font-weight="700" x="40" y="133">
+            Байты без сжатия
+        </text>
+        <text font-size="17" x="40" y="177">База</text>
+        <rect fill="#597991" height="38" rx="5" width="733" x="155" y="151" />
+        <text font-size="17" x="900" y="177">964,459</text>
+        <text font-size="17" x="40" y="231">Кандидат</text>
+        <rect fill="#16846b" height="38" rx="5" width="757" x="155" y="205" />
+        <text font-size="17" x="923" y="231">995,587</text>
+        <text font-size="18" font-weight="600" x="155" y="278">
+            +31 128 байт · +3,23%
+        </text>
+        <text font-size="21" font-weight="700" x="40" y="334">
+            Байты gzip
+        </text>
+        <text font-size="17" x="40" y="378">База</text>
+        <rect fill="#597991" height="38" rx="5" width="232" x="155" y="352" />
+        <text font-size="17" x="404" y="378">305,344</text>
+        <text font-size="17" x="40" y="432">Кандидат</text>
+        <rect fill="#16846b" height="38" rx="5" width="239" x="155" y="406" />
+        <text font-size="17" x="411" y="432">315,103</text>
+        <text font-size="18" font-weight="600" x="155" y="479">
+            +9 759 байт · +3,20%
+        </text>
+        <text font-size="16" x="40" y="537">
+            Только исторический JavaScript; без медиа A/V и установочных
+            пакетов.
+        </text>
+        <text font-size="16" x="40" y="563">
+            Масштаб начинается с нуля.
+        </text>
+    </g>
+</svg>

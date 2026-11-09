@@ -7,7 +7,7 @@
     xmlns="http://www.w3.org/2000/svg"
 >
     <title id="title">
-        Post-beta JavaScript size / Размер JavaScript после интеграции беты
+        Post-beta JavaScript size
     </title>
     <desc id="desc">
         Complete web entry and all optional providers, raw and separately
@@ -40,11 +40,10 @@
     </style>
     <rect fill="#111a2b" height="620" rx="24" width="1200" />
     <text class="h" x="40" y="53">
-        Measured JavaScript cost / Измеренный объём JavaScript
+        Measured JavaScript cost
     </text>
     <text class="sub" x="40" y="89">
-        beta.4 source 39287792 → integration 9663b681 · same toolchain /
-        одинаковый инструментарий
+        beta.4 source 39287792 → integration 9663b681 · same toolchain
     </text>
     <rect
         fill="#1c2940"
@@ -55,7 +54,7 @@
         x="40"
         y="125"
     />
-    <text class="value" x="64" y="163">Raw bytes / Без сжатия</text>
+    <text class="value" x="64" y="163">Raw bytes</text>
     <text class="label" x="64" y="213">beta.4 source · 7 providers</text>
     <rect fill="#91bfff" height="38" rx="5" width="448.44" x="64" y="235" />
     <text class="value" x="64" y="302">964,876 B</text>
@@ -74,7 +73,7 @@
         x="620"
         y="125"
     />
-    <text class="value" x="644" y="163">gzip-9 bytes / После сжатия</text>
+    <text class="value" x="644" y="163">gzip-9 bytes</text>
     <text class="label" x="644" y="213">beta.4 source · 7 providers</text>
     <rect fill="#91bfff" height="38" rx="5" width="451.7" x="644" y="235" />
     <text class="value" x="644" y="302">305,452 B</text>
@@ -88,10 +87,9 @@
         Entry + every optional provider. No measured execution-speed claim.
     </text>
     <text class="sub" x="40" y="558">
-        Основной файл + все провайдеры. Это объём, не измерение скорости.
+        Entry + all providers. Bytes, not execution speed.
     </text>
     <text class="small" x="40" y="594">
-        Excludes media engines, locales, styles and video · Не включает
-        медиадвижки, словари, стили и видео
+        Excludes media engines, language dictionaries, styles and video.
     </text>
 </svg>

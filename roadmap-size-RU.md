@@ -14,7 +14,7 @@
 
 [Руководство по возможностям](https://github.com/open-ott-play/ottplay-foss/wiki/roadmap-delivery-RU) · [Исходные измерения](https://github.com/open-ott-play/ottplay-foss/blob/f51bac7ac2327d6cfab9e4c72a02f0d7e7311ff0/docs/evidence/roadmap-size-20261015.json)
 
-![Сравнение всего JavaScript плеера одинаковым набором инструментов](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-size.svg)
+![Сравнение всего JavaScript плеера одинаковым набором инструментов](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/roadmap-size-ru.svg)
 
 Эта страница сохраняет измерения JavaScript для указанных ниже снимков исходного кода. Они не измеряют текущую ревизию, установочные пакеты или сетевой трафик.
 
@@ -34,7 +34,7 @@
 
 ## Интеграция после беты
 
-![Полный JavaScript после интеграции beta.4](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/post-beta-size.svg)
+![Полный JavaScript после интеграции beta.4](https://raw.githubusercontent.com/wiki/open-ott-play/ottplay-foss/assets/post-beta-size-ru.svg)
 
 Более позднее сравнение воспроизводит исходники beta.4 `39287792` относительно runtime `9663b681`, включая интеграцию Plex и восстановление повреждённых настроек, с теми же Node 26.8.2, Rollup 4.64.5 и Terser 5.51.2:
 
